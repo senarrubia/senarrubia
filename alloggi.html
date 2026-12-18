@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="it" data-radice="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alloggi · S'Ena Arrubia Camping Village</title>
+<meta name="description" content="Case mobili, tende lodge e piazzole nella pineta di Arborea. Filtra per numero di ospiti e dotazioni e confronta gli alloggi.">
+<!-- LINGUE:INIZIO -->
+<link rel="canonical" href="https://www.senarrubia.com/alloggi">
+<link rel="alternate" hreflang="it" href="https://www.senarrubia.com/alloggi">
+<link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/accommodation">
+<link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/unterkuenfte">
+<link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/accommodation">
+<!-- LINGUE:FINE -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/brand/pittogramma-ufficiale.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/sito.css">
+<link rel="stylesheet" href="css/v2.css">
+</head>
+<body>
+<div data-testata></div>
+
+<main>
+  <section class="apertura" style="height:62svh">
+    <div class="apertura__img"><img src="assets/foto/web/camping-village-sena-arrubia-campeggio-pineta-casette-04-2400.webp" width="2400" height="1600" alt="Case mobili tra i tronchi dei pini" fetchpriority="high" decoding="async"></div>
+    <div class="apertura__corpo contenitore">
+      <nav class="briciole" aria-label="Sei qui"><a href="./">Home</a><span aria-hidden="true">/</span><span>Alloggi</span></nav>
+      <h1>Trova il tuo alloggio</h1>
+      <p>Sei case mobili e due tende lodge nella pineta, a pochi passi dal mare. Dicci quanti siete e cosa ti serve: vedrai solo quelle adatte a te.</p>
+    </div>
+  </section>
+
+  <!-- FILTRO ------------------------------------------------------------>
+  <div class="filtro" id="filtro">
+    <div class="contenitore filtro__riga">
+      <div class="segmento segmento--tipo" role="group" aria-label="Tipologia">
+        <span class="segmento__cursore" aria-hidden="true"></span>
+        <button type="button" data-tipo="tutte" aria-pressed="true">Tutte</button>
+        <button type="button" data-tipo="casa" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="assets/icone/sistemazione.svg#casa-mobile"/></svg>Case<span class="solo-largo"> mobili</span></button>
+        <button type="button" data-tipo="tenda" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="assets/icone/sistemazione.svg#tenda"/></svg>Tende<span class="solo-largo"> lodge</span></button>
+      </div>
+
+      <div class="foglio" id="foglio" role="dialog" aria-label="Filtri">
+        <div class="foglio__testa"><strong>Filtri</strong><button type="button" class="tondo" data-chiudi-foglio aria-label="Chiudi"><svg class="ic"><use href="assets/icone/sistemazione.svg#chiudi"/></svg></button></div>
+        <div class="foglio__gruppo">
+          <span>Quanti siete</span>
+          <div class="filtro__ospiti">
+            <span>Siamo in</span>
+            <span class="contatore__ctrl">
+              <button type="button" class="tondo" id="osp-meno" aria-label="Una persona in meno"><svg class="ic"><use href="assets/icone/sistemazione.svg#meno"/></svg></button>
+              <output id="osp" aria-live="polite">2</output>
+              <button type="button" class="tondo" id="osp-piu" aria-label="Una persona in più"><svg class="ic"><use href="assets/icone/sistemazione.svg#piu"/></svg></button>
+            </span>
+          </div>
+        </div>
+        <div class="foglio__gruppo">
+          <span>Ti serve</span>
+          <div class="filtro__chips" id="chips" role="group" aria-label="Dotazioni"></div>
+        </div>
+        <div class="foglio__piede">
+          <button type="button" class="btn btn--linea" data-azzera>Azzera</button>
+          <button type="button" class="btn btn--scuro" data-chiudi-foglio id="vedi">Vedi 8 alloggi</button>
+        </div>
+      </div>
+
+      <div class="filtro__dx">
+        <button type="button" class="chip-f filtro__apri" id="apri-foglio"><svg class="ic" aria-hidden="true"><use href="assets/icone/sistemazione.svg#filtro"/></svg>Filtri <span id="n-filtri"></span></button>
+        <div class="segmento vista" role="group" aria-label="Vista">
+          <span class="segmento__cursore" aria-hidden="true"></span>
+          <button type="button" data-vista="schede" aria-pressed="true" aria-label="Schede"><svg class="ic"><use href="assets/icone/sistemazione.svg#griglia"/></svg></button>
+          <button type="button" data-vista="confronto" aria-pressed="false" aria-label="Confronta in tabella"><svg class="ic"><use href="assets/icone/sistemazione.svg#tabella"/></svg>Confronta</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foglio-sfondo" data-chiudi-foglio></div>
+
+  <div class="contenitore">
+    <div class="filtro__esito">
+      <p class="filtro__conta" id="conta" aria-live="polite"></p>
+      <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+        <label class="filtro__ordina">Ordina
+          <select class="campo-select" id="ordina">
+            <option value="consigliate">Consigliate</option>
+            <option value="spazio">Più spaziose</option>
+            <option value="posti">Più posti letto</option>
+          </select>
+        </label>
+        <button type="button" class="filtro__azzera" data-azzera hidden>Azzera filtri</button>
+      </div>
+    </div>
+    <div class="risultati" id="risultati"></div>
+    <div class="confronto-box" id="confronto" hidden></div>
+  </div>
+
+  <!-- V2 · COMPRESO E NON COMPRESO ------------------------------------->
+  <section class="sezione sezione--sabbia" aria-labelledby="t-incl">
+    <div class="contenitore">
+      <div class="intesta">
+        <div>
+          <p class="occhiello">In ogni alloggio</p>
+          <h2 class="titolo-l" id="t-incl" data-righe>Cosa è compreso, <em>e cosa no</em></h2>
+        </div>
+        <button type="button" class="chip-i appare" data-apri="cassetto-condizioni"><span class="chip-i__i" aria-hidden="true">i</span>Condizioni di prenotazione</button>
+      </div>
+      <div class="compreso" id="compreso"></div>
+    </div>
+  </section>
+
+  <!-- PIAZZOLE ----------------------------------------------------------->
+  <section class="sezione" aria-labelledby="t-piaz">
+    <div class="contenitore">
+      <div class="piazzole appare">
+        <div class="piazzole__foto"><img src="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-relax-01-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-relax-01-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-piazzole-camper-relax-01-1600.webp 1600w, assets/foto/web/camping-village-sena-arrubia-piazzole-camper-relax-01-2400.webp 2000w" sizes="(max-width: 860px) 390px, 1700px" width="2000" height="1333" alt="Ragazza si rilassa accanto al camper" loading="lazy" decoding="async"></div>
+        <div class="piazzole__corpo">
+          <p class="occhiello">Hai la tua casa con te?</p>
+          <h2 class="titolo-l" id="t-piaz">Piazzole per camper, caravan e tende</h2>
+          <ul>
+            <li><img src="assets/icone/camper-roulotte.svg" alt="">Fondo sabbioso, ben ombreggiate nella pineta</li>
+            <li><img src="assets/icone/camper-service.svg" alt="">La maggior parte con corrente a 6 ampere</li>
+            <li><img src="assets/icone/docce-servizi.svg" alt="">Due servizi igienici con doccia calda gratuita</li>
+            <li><img src="assets/icone/bird-watching.svg" alt="">Davanti all’oasi o vicino a piscina e spiaggia</li>
+          </ul>
+          <a class="btn btn--bianco" href="piazzole" style="justify-self:start">Piazzole S, M e L <svg class="ic" aria-hidden="true"><use href="assets/icone/sistemazione.svg#freccia"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div data-piede></div>
+
+<aside class="cassetto" id="cassetto-condizioni" role="dialog" aria-modal="true" aria-labelledby="t-cond" hidden>
+  <div class="cassetto__testa"><h2 id="t-cond"><span class="chip-i__i" aria-hidden="true">i</span>Condizioni di prenotazione</h2><button type="button" class="tondo cassetto__chiudi" aria-label="Chiudi"><svg class="ic"><use href="assets/icone/sistemazione.svg#chiudi"/></svg></button></div>
+  <div class="cassetto__corpo"><dl class="lista-def" id="condizioni"></dl><h3>Documenti</h3><ul class="documenti" id="documenti"></ul></div>
+</aside>
+
+<!-- V2 · date e ospiti per l'alloggio scelto: apre il motore con quell'alloggio in cima -->
+<aside class="cassetto" id="cassetto-date" role="dialog" aria-modal="true" aria-labelledby="t-date" hidden>
+  <div class="cassetto__testa"><h2 id="t-date">Verifica le date</h2><button type="button" class="tondo cassetto__chiudi" aria-label="Chiudi"><svg class="ic"><use href="assets/icone/sistemazione.svg#chiudi"/></svg></button></div>
+  <div class="cassetto__corpo">
+    <form class="box-prenota box-prenota--cassetto" id="form-date" data-prenota="" novalidate aria-label="Verifica disponibilità">
+      <div class="box-prenota__testa"><strong id="date-nome">Alloggio</strong><span id="date-posti"></span></div>
+      <div class="box-prenota__date">
+        <label>Arrivo<input type="date" data-arrivo required></label>
+        <label>Partenza<input type="date" data-partenza required></label>
+      </div>
+      <div class="contatore" data-conta="adulti">
+        <span class="contatore__nome">Adulti<small>Dai 18 anni</small></span>
+        <span class="contatore__ctrl"><button type="button" class="tondo" data-meno aria-label="Meno adulti"><svg class="ic"><use href="assets/icone/sistemazione.svg#meno"/></svg></button><output>2</output><button type="button" class="tondo" data-piu aria-label="Più adulti"><svg class="ic"><use href="assets/icone/sistemazione.svg#piu"/></svg></button></span>
+      </div>
+      <div class="contatore" data-conta="bambini">
+        <span class="contatore__nome">Bambini<small>Da 0 a 17 anni</small></span>
+        <span class="contatore__ctrl"><button type="button" class="tondo" data-meno aria-label="Meno bambini"><svg class="ic"><use href="assets/icone/sistemazione.svg#meno"/></svg></button><output>0</output><button type="button" class="tondo" data-piu aria-label="Più bambini"><svg class="ic"><use href="assets/icone/sistemazione.svg#piu"/></svg></button></span>
+      </div>
+      <div class="eta-bimbi" data-eta hidden></div>
+      <p class="box-prenota__errore" data-errore role="alert"></p>
+      <button type="submit" class="btn btn--pieno">Verifica disponibilità e prezzi</button>
+      <p class="box-prenota__nota">Si apre il nostro sistema di prenotazione, con questo alloggio per primo.<br>Preferisci parlarci? <a href="https://www.senarrubia.com/richiesta-disponibilita/" target="_blank" rel="noopener">Richiedi un preventivo</a></p>
+    </form>
+  </div>
+</aside>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/catalogo.js"></script>
+<script src="js/dati.js"></script>
+<script src="js/foto-web.js"></script>
+<script src="js/foto-tag.js"></script>
+<script src="js/sito.js"></script>
+<script src="js/filtro.js"></script>
+<script src="js/v2.js"></script>
+</body>
+</html>

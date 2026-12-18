@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="it" data-radice="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piazzole per tende, roulotte e camper · S'Ena Arrubia Camping Village</title>
+<meta name="description" content="Piazzole S, M e L nella pineta di Arborea per tende, roulotte e camper: misure, zone, distanze da spiaggia, piscina e servizi.">
+<!-- LINGUE:INIZIO -->
+<link rel="canonical" href="https://www.senarrubia.com/piazzole">
+<link rel="alternate" hreflang="it" href="https://www.senarrubia.com/piazzole">
+<link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/pitches">
+<link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/stellplaetze">
+<link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/pitches">
+<!-- LINGUE:FINE -->
+<meta name="robots" content="noindex">
+<!-- BOZZA V2 · rif. capasquali.it/it/camping: divisione per misura + mappa come base -->
+<link rel="icon" href="assets/brand/pittogramma-ufficiale.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/sito.css">
+<link rel="stylesheet" href="css/v2.css">
+</head>
+<body>
+<div data-testata></div>
+
+<main>
+  <section class="apertura" style="height:66svh">
+    <div class="apertura__img"><img src="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-01-2400.webp" width="2400" height="1600" alt="Colazione all&#x27;ombra accanto al camper" fetchpriority="high" decoding="async"></div>
+    <div class="apertura__corpo contenitore">
+      <nav class="briciole" aria-label="Sei qui"><a href="./">Home</a><span aria-hidden="true">/</span><span>Piazzole</span></nav>
+      <h1>Piazzole S, M e L</h1>
+      <p>Per tende, roulotte e camper, all’ombra della pineta. Tre misure, quattro zone: dicci con cosa viaggi e ti mostriamo dove stai meglio.</p>
+    </div>
+  </section>
+
+  <!-- CON COSA VIAGGI ------------------------------------------------------>
+  <section class="sezione" aria-labelledby="t-mezzo" style="padding-bottom:clamp(60px,8vw,110px)">
+    <div class="contenitore">
+      <div class="intesta" style="margin-bottom:28px">
+        <div><p class="occhiello">Trova la misura</p><h2 class="titolo-l" id="t-mezzo" data-righe>Con cosa viaggi?</h2></div>
+        <p class="sotto-titolo appare">Le piazzole sono divise per misura, in base all’ingombro del mezzo. Ognuna ospita una sola unità: tenda, roulotte o camper.</p>
+      </div>
+      <div class="mezzi appare" role="group" aria-label="Il tuo mezzo" id="mezzi">
+        <button type="button" class="mezzo" data-mezzo="tenda" aria-pressed="false"><img src="assets/icone/tenda.svg" alt=""><span>Tenda piccola<small>Canadese, igloo</small></span></button>
+        <button type="button" class="mezzo" data-mezzo="tenda-grande" aria-pressed="false"><img src="assets/icone/tenda.svg" alt=""><span>Tenda familiare</span></button>
+        <button type="button" class="mezzo" data-mezzo="roulotte" aria-pressed="false"><img src="assets/icone/camper-roulotte.svg" alt=""><span>Roulotte</span></button>
+        <button type="button" class="mezzo" data-mezzo="camper" aria-pressed="false"><img src="assets/icone/camper-roulotte.svg" alt=""><span>Camper<small>Fino a 8 metri</small></span></button>
+        <button type="button" class="mezzo" data-mezzo="camper-grande" aria-pressed="false"><img src="assets/icone/camper-roulotte.svg" alt=""><span>Camper grande<small>Oltre gli 8 metri</small></span></button>
+      </div>
+      <div class="taglie" id="taglie"></div>
+    </div>
+  </section>
+
+  <!-- LE ZONE SULLA MAPPA -------------------------------------------------->
+  <section class="sezione sezione--acqua" aria-labelledby="t-zone">
+    <div class="contenitore">
+      <div class="intesta">
+        <div><p class="occhiello">Dove sono</p><h2 class="titolo-l" id="t-zone" data-righe>Quattro zone, <em>ognuna col suo carattere</em></h2></div>
+        <div class="zone-tab appare" role="group" aria-label="Zone" id="zone-tab"></div>
+      </div>
+      <div class="zone-mappa">
+        <div class="mappa-int appare" id="mappa"></div>
+        <div class="zone-mappa__info appare" id="zona-info" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PER TUTTE LE PIAZZOLE ------------------------------------------------>
+  <section class="sezione" aria-labelledby="t-tutte">
+    <div class="contenitore">
+      <div class="intesta">
+        <div><p class="occhiello">In ogni piazzola</p><h2 class="titolo-l" id="t-tutte" data-righe>Cosa trovi, e cosa sapere</h2></div>
+        <a class="link-freccia appare" href="info-utili#arrivo">Tutte le regole <svg class="ic" aria-hidden="true"><use href="assets/icone/sistemazione.svg#freccia"/></svg></a>
+      </div>
+      <ul class="griglia-ic" style="margin-bottom:28px">
+        <li class="appare"><img src="assets/icone/docce-servizi.svg" alt=""><span>Docce calde gratuite<small>Due blocchi di servizi igienici, con lavatoi per stoviglie</small></span></li>
+        <li class="appare"><span><svg class="ic"><use href="assets/icone/sistemazione.svg#energia"/></svg></span><span>Corrente 220 V · 6 A<small>Nella maggior parte delle piazzole, allaccio autorizzato dalla reception</small></span></li>
+        <li class="appare"><img src="assets/icone/camper-service.svg" alt=""><span>Camper service<small>Carico acqua e scarico, WC chimico</small></span></li>
+        <li class="appare"><img src="assets/icone/acqua-potabile.svg" alt=""><span>Acqua potabile<small>Fontanelle nel campeggio</small></span></li>
+        <li class="appare"><img src="assets/icone/barbecue.svg" alt=""><span>Barbecue comuni<small>Solo carbonella, mai in piazzola</small></span></li>
+        <li class="appare"><img src="assets/icone/lavanderia.svg" alt=""><span>Lavanderia<small>Nella zona 200. Lavatrici, asciugatrici, lavatoi panni e area stenditoio comune</small></span></li>
+      </ul>
+      <ul class="in-breve-l">
+        <li class="appare"><span class="segno"><svg class="ic"><use href="assets/icone/sistemazione.svg#orologio"/></svg></span><span><b>Partenza entro le 12</b>Dopo, si conta un giorno in più.</span></li>
+        <li class="appare is-no"><span class="segno"><svg class="ic"><use href="assets/icone/sistemazione.svg#no"/></svg></span><span><b>Auto nel parcheggio</b>In piazzola solo per scaricare all’arrivo e caricare alla partenza.</span></li>
+        <li class="appare is-no"><span class="segno"><svg class="ic"><use href="assets/icone/sistemazione.svg#no"/></svg></span><span><b>Niente fuochi</b>I fornelli a gas vanno tenuti a più di 1 metro dalle piante.</span></li>
+        <li class="appare"><span class="segno"><svg class="ic"><use href="assets/icone/sistemazione.svg#info"/></svg></span><span><b>Vietato legare i fili ai pali</b></span></li>
+      </ul>
+      <div class="galleria-cani appare" style="margin-top:clamp(40px,5vw,64px)">
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-servizi-igienici-01-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-servizi-igienici-01-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-servizi-igienici-01-1600.webp 1355w" sizes="(max-width: 900px) 85vw, 540px" width="1355" height="2400" alt="Servizi igienici: lavabi e specchi" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-servizi-lavanderia-01-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-servizi-lavanderia-01-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-servizi-lavanderia-01-1600.webp 1600w, assets/foto/web/camping-village-sena-arrubia-servizi-lavanderia-01-2400.webp 2400w" sizes="(max-width: 900px) 85vw, 540px" width="2400" height="1600" alt="Ragazza usa la lavatrice in lavanderia" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-servizi-lavatoi-01-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-servizi-lavatoi-01-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-servizi-lavatoi-01-1600.webp 1600w, assets/foto/web/camping-village-sena-arrubia-servizi-lavatoi-01-2400.webp 2400w" sizes="(max-width: 900px) 85vw, 540px" width="2400" height="1600" alt="Lavatoi all’aperto" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-servizi-stenditoio-01-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-servizi-stenditoio-01-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-servizi-stenditoio-01-1600.webp 1600w" sizes="(max-width: 900px) 85vw, 540px" width="1600" height="1200" alt="Panni stesi nell’area stenditoio comune" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sezione sezione--acqua" aria-labelledby="t-galleria-piaz">
+    <div class="contenitore">
+      <div class="intesta">
+        <div>
+          <p class="occhiello">Le piazzole</p>
+          <h2 class="titolo-l" id="t-galleria-piaz" data-righe>Ognuno porta <em>la sua casa</em></h2>
+          <p class="lead">Tende, roulotte e camper, ognuno con il suo spazio all’ombra della pineta.</p>
+        </div>
+      </div>
+      <div class="galleria-cani appare">
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-piazzole-numerata-01-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-piazzole-numerata-01-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-piazzole-numerata-01-1600.webp 1600w, assets/foto/web/camping-village-sena-arrubia-piazzole-numerata-01-2400.webp 2400w" sizes="(max-width: 900px) 85vw, 540px" width="2400" height="1600" alt="Biciclette in una piazzola numerata" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-04-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-04-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-piazzole-camper-04-1600.webp 1600w, assets/foto/web/camping-village-sena-arrubia-piazzole-camper-04-2400.webp 2000w" sizes="(max-width: 900px) 85vw, 540px" width="2000" height="1333" alt="Piazzole camper sotto i grandi pini" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-03-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-03-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-piazzole-camper-03-1600.webp 1600w, assets/foto/web/camping-village-sena-arrubia-piazzole-camper-03-2400.webp 2000w" sizes="(max-width: 900px) 85vw, 540px" width="2000" height="1333" alt="Camper in pineta con vista sullo stagno" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-05-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-05-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-piazzole-camper-05-1600.webp 1600w, assets/foto/web/camping-village-sena-arrubia-piazzole-camper-05-2400.webp 2000w" sizes="(max-width: 900px) 85vw, 540px" width="2000" height="1333" alt="Camper con tendalino in piazzola" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-piazzole-tenda-01-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-piazzole-tenda-01-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-piazzole-tenda-01-1600.webp 1600w, assets/foto/web/camping-village-sena-arrubia-piazzole-tenda-01-2400.webp 2000w" sizes="(max-width: 900px) 85vw, 540px" width="2000" height="1600" alt="Ragazza legge accanto alla tenda in pineta" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-piazzole-tenda-tetto-01-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-piazzole-tenda-tetto-01-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-piazzole-tenda-tetto-01-1600.webp 1600w, assets/foto/web/camping-village-sena-arrubia-piazzole-tenda-tetto-01-2400.webp 2000w" sizes="(max-width: 900px) 85vw, 540px" width="2000" height="1333" alt="Fuoristrada con tenda sul tetto tra i pini" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-piazzole-tende-01-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-piazzole-tende-01-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-piazzole-tende-01-1600.webp 1600w, assets/foto/web/camping-village-sena-arrubia-piazzole-tende-01-2400.webp 2000w" sizes="(max-width: 900px) 85vw, 540px" width="2000" height="1333" alt="Viale tra tende e casette nella pineta" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-cani-01-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-cani-01-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-piazzole-camper-cani-01-1600.webp 1600w, assets/foto/web/camping-village-sena-arrubia-piazzole-camper-cani-01-2400.webp 2000w" sizes="(max-width: 900px) 85vw, 540px" width="2000" height="1333" alt="Camper in pineta con due cani a spasso" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-piazzole-tende-02-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-piazzole-tende-02-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-piazzole-tende-02-1600.webp 1600w, assets/foto/web/camping-village-sena-arrubia-piazzole-tende-02-2400.webp 2000w" sizes="(max-width: 900px) 85vw, 540px" width="2000" height="1333" alt="Tende e camper nella pineta" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-piazzole-tende-03-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-piazzole-tende-03-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-piazzole-tende-03-1600.webp 1600w, assets/foto/web/camping-village-sena-arrubia-piazzole-tende-03-2400.webp 2000w" sizes="(max-width: 900px) 85vw, 540px" width="2000" height="1500" alt="Tende e camper tra i pini (foto da smartphone)" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-11-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-11-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-piazzole-camper-11-1600.webp 1600w, assets/foto/web/camping-village-sena-arrubia-piazzole-camper-11-2400.webp 2000w" sizes="(max-width: 900px) 85vw, 540px" width="2000" height="1123" alt="Camper e pini piegati dal vento" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-09-1600.webp" srcset="assets/foto/web/camping-village-sena-arrubia-piazzole-camper-09-800.webp 800w, assets/foto/web/camping-village-sena-arrubia-piazzole-camper-09-1600.webp 1600w" sizes="(max-width: 900px) 85vw, 540px" width="1600" height="902" alt="Piazzole ampie in pineta" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ:INIZIO · generato da genera-faq.py -->
+  <section class="sezione" aria-labelledby="t-faq-piaz">
+    <div class="contenitore faq-blocco">
+      <div>
+        <p class="occhiello">Domande frequenti</p>
+        <h2 class="titolo-l" id="t-faq-piaz" data-righe>Le domande <em>sulle piazzole</em></h2>
+        <a class="link-freccia" href="faq">Tutte le domande frequenti <svg class="ic"><use href="assets/icone/sistemazione.svg#freccia"/></svg></a>
+      </div>
+      <div class="faq-lista">
+        <details class="esteso faq"><summary>Quali misure di piazzola ci sono? <svg class="ic" aria-hidden="true"><use href="assets/icone/sistemazione.svg#piu"/></svg></summary><div class="esteso__testo"><p>Le piazzole sono di tre misure (S, M e L), da scegliere in base all’ingombro della tua sistemazione: dalla tenda piccola al camper di oltre 8 metri. Nella pagina <a href="piazzole">Piazzole</a> trovi la misura più adatta al tuo modo di viaggiare.</p></div></details>
+        <details class="esteso faq"><summary>Le piazzole hanno la corrente elettrica? <svg class="ic" aria-hidden="true"><use href="assets/icone/sistemazione.svg#piu"/></svg></summary><div class="esteso__testo"><p>Alcune piazzole sono servite da corrente elettrica, altre no. Dove è disponibile, l’allaccio è a 220 V e 6 ampere. Per collegarti alla colonnina devi avere un cavo con presa industriale: la distanza massima tra la colonnina e la piazzola è di 25 metri. Si collega un apparecchio per presa, con cavi sistemati in modo da non ostruire i passaggi.</p></div></details>
+        <details class="esteso faq"><summary>Le piazzole sono all’ombra? <svg class="ic" aria-hidden="true"><use href="assets/icone/sistemazione.svg#piu"/></svg></summary><div class="esteso__testo"><p>Sì, quasi tutte le piazzole si trovano all’ombra dei pini, con fondo sabbioso. Sono distribuite in diverse zone del campeggio, come indicato nella pagina <a href="mappa">Mappa</a>.</p></div></details>
+        <details class="esteso faq"><summary>Quali servizi ci sono per chi viaggia in camper/roulotte o tenda? <svg class="ic" aria-hidden="true"><use href="assets/icone/sistemazione.svg#piu"/></svg></summary><div class="esteso__testo"><p>Il campeggio dispone di un camper service con carico dell’acqua, scarico delle acque grigie e svuotamento del WC chimico. In diversi punti del campeggio sono inoltre a disposizione punti acqua. Nei due blocchi di servizi igienici le docce calde sono gratuite e sono disponibili lavelli per le stoviglie. Sono presenti anche una lavanderia e una zona stenditoio.</p></div></details>
+        <details class="esteso faq"><summary>Posso scegliere la piazzola? <svg class="ic" aria-hidden="true"><use href="assets/icone/sistemazione.svg#piu"/></svg></summary><div class="esteso__testo"><p>Non è possibile scegliere una piazzola specifica: viene assegnata da noi in base alla disponibilità, e all’arrivo ti accompagniamo. Quando chiedi il preventivo, indicaci date, mezzo e preferenze: faremo il possibile per accontentarti.</p></div></details>
+        <details class="esteso faq"><summary>C’è un soggiorno minimo in piazzola? <svg class="ic" aria-hidden="true"><use href="assets/icone/sistemazione.svg#piu"/></svg></summary><div class="esteso__testo"><p>In alcuni periodi, come Ferragosto, può essere richiesto un soggiorno minimo. Per una sola notte non si può prenotare, ma puoi arrivare direttamente, in base alla disponibilità.</p></div></details>
+      </div>
+    </div>
+  </section>
+  <!-- FAQ:FINE -->
+
+  <section class="sezione sezione--cotto" aria-labelledby="t-prev">
+    <span class="se-archi se-archi--bs" style="--se-archi-d:560px;opacity:.1" aria-hidden="true"></span>
+    <div class="contenitore" style="display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap">
+      <div><p class="occhiello">Piazzole</p><h2 class="titolo-xl" id="t-prev" style="margin:0">Scrivici date e mezzo, <em>ti rispondiamo noi</em></h2></div>
+      <a class="btn btn--bianco" href="https://www.senarrubia.com/richiesta-disponibilita/" target="_blank" rel="noopener">Richiedi un preventivo <svg class="ic" aria-hidden="true"><use href="assets/icone/sistemazione.svg#freccia"/></svg></a>
+    </div>
+  </section>
+</main>
+
+<div data-piede></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/catalogo.js"></script>
+<script src="js/dati.js"></script>
+<script src="js/foto-web.js"></script>
+<script src="js/foto-tag.js"></script>
+<script src="js/mappa.js"></script>
+<script>
+(function () {
+  const radice = document.documentElement.getAttribute('data-radice') || '';
+  const ic = n => `<svg class="ic" aria-hidden="true"><use href="${radice}assets/icone/sistemazione.svg#${n}"/></svg>`;
+  const pill = n => `<span class="zona-pill"><i style="background:var(--zona-${n})"></i>${n}</span>`;
+  const scala = { s: 56, m: 76, l: 100 };
+
+  // Taglie S M L
+  const $t = document.getElementById('taglie');
+  $t.innerHTML = PIAZZOLE.map(p => `
+    <article class="taglia appare" data-taglia="${p.id}">
+      <span class="taglia__sigla" aria-hidden="true">${p.sigla}</span>
+      <div><h3>${t('Piazzola {{nome}}').replace('{{nome}}', p.nome)}</h3><p>${p.per}</p></div>
+      <div class="taglia__ingombro" aria-hidden="true"><img src="${radice}assets/icone/${p.id === 's' ? 'tenda' : 'camper-roulotte'}.svg" alt="" style="height:${scala[p.id]}%"></div>
+      <ul>
+        <li><span>${t('Misure')}</span><strong>${p.misure}</strong></li>
+        <li><span>${t('Corrente')}</span><strong>6 A</strong></li>
+        <li><span>${t('Fondo')}</span><strong>${t('Sabbia, ombreggiata')}</strong></li>
+      </ul>
+      <div class="zone-pill" aria-label="${t('Zone')}">${p.zone.map(pill).join('')}</div>
+    </article>`).join('');
+
+  const mezzi = document.getElementById('mezzi');
+  mezzi.addEventListener('click', e => {
+    const b = e.target.closest('[data-mezzo]'); if (!b) return;
+    const gia = b.getAttribute('aria-pressed') === 'true';
+    mezzi.querySelectorAll('[data-mezzo]').forEach(x => x.setAttribute('aria-pressed', 'false'));
+    $t.classList.toggle('ha-scelta', !gia);
+    $t.querySelectorAll('.taglia').forEach(el => el.classList.remove('is-adatta'));
+    if (gia) return;
+    b.setAttribute('aria-pressed', 'true');
+    const adatte = PIAZZOLE.filter(x => x.mezzi.includes(b.dataset.mezzo));
+    adatte.forEach(p => {
+      const el = $t.querySelector(`[data-taglia="${p.id}"]`);
+      el.classList.add('is-adatta');
+      if (window.gsap && !matchMedia('(prefers-reduced-motion: reduce)').matches) gsap.fromTo(el, { scale: .97 }, { scale: 1, duration: .6, ease: 'back.out(2)' });
+    });
+    mappa.zona(adatte[0].zone[0]);
+  });
+
+  // Zone sulla mappa
+  const $info = document.getElementById('zona-info'), $tab = document.getElementById('zone-tab');
+  $tab.innerHTML = ZONE.filter(z => z.n !== 200).map(z => `<button type="button" data-z="${z.n}" aria-pressed="false"><i style="background:var(--zona-${z.n})"></i>${z.n}</button>`).join('');
+  const mostra = n => {
+    const z = ZONE.find(x => x.n === n);
+    $tab.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.z === n));
+    const taglie = PIAZZOLE.filter(p => p.zone.includes(n)).map(p => p.sigla).join(', ');
+    $info.innerHTML = `
+      <h3><i style="background:var(--zona-${n})"></i>${z.nome}</h3>
+      <p>${z.dove}</p>
+      <p><strong>${z.ospita}.</strong> ${t('Piazzole {{sigle}}.').replace('{{sigle}}', taglie)}</p>
+      <div class="metri">
+        <div><img src="${radice}assets/icone/spiaggia-cani.svg" alt=""><small>${t('Spiaggia')}</small><strong>${z.distanze.spiaggia} m</strong></div>
+        <div><img src="${radice}assets/icone/piscina.svg" alt=""><small>${t('Piscina')}</small><strong>${z.distanze.piscina} m</strong></div>
+        <div><img src="${radice}assets/icone/docce-servizi.svg" alt=""><small>${t('Servizi')}</small><strong>${z.distanze.servizi} m</strong></div>
+      </div>
+      <ul class="vicino">${z.vicino.map(v => `<li>${v}</li>`).join('')}</ul>
+      <a class="link-freccia" href="${pagina('mappa')}">${t('Tutti i servizi sulla mappa')} ${ic('freccia')}</a>`;
+    if (window.gsap && !matchMedia('(prefers-reduced-motion: reduce)').matches) gsap.fromTo($info.children, { opacity: 0, y: 12 }, { opacity: 1, y: 0, stagger: .04, duration: .45, ease: 'power3.out', overwrite: true, clearProps: 'opacity,transform' });
+  };
+  const mappa = montaMappa(document.getElementById('mappa'), { quandoZona: mostra, zona: 300, aree: MAPPA.piazzole, sizes: '(max-width: 760px) 230vw, (max-width: 960px) 100vw, 760px' });
+  $tab.addEventListener('click', e => { const b = e.target.closest('[data-z]'); if (b) mappa.zona(+b.dataset.z); });
+})();
+</script>
+<script src="js/sito.js"></script>
+</body>
+</html>

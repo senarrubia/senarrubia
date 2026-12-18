@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-radice="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work with us · S'Ena Arrubia Camping Village</title>
+<meta name="description" content="Open application for the season at the S'Ena Arrubia campsite in Arborea: reception, waiting staff, kitchen, entertainment, cleaning, maintenance.">
+<!-- LINGUE:INIZIO -->
+<link rel="canonical" href="https://www.senarrubia.com/en/work-with-us">
+<link rel="alternate" hreflang="it" href="https://www.senarrubia.com/lavora-con-noi">
+<link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/work-with-us">
+<link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/jobs">
+<link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/work-with-us">
+<!-- LINGUE:FINE -->
+<meta name="robots" content="noindex">
+<!-- BOZZA V2 · richiesta del cliente: area invio CV per candidature spontanee.
+     Il modulo è dimostrativo: va collegato a una casella email o a un servizio di invio moduli. -->
+<link rel="icon" href="../assets/brand/pittogramma-ufficiale.svg">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/sito.css">
+<link rel="stylesheet" href="../css/v2.css">
+</head>
+<body>
+<div data-testata></div>
+
+<main>
+  <section class="apertura" style="height:62svh">
+    <div class="apertura__img"><img src="../assets/foto/web/camping-village-sena-arrubia-ristorante-piatti-02-2400.webp" width="2400" height="1350" alt="Spaghetti with clams and white wine" fetchpriority="high" decoding="async"></div>
+    <div class="apertura__corpo contenitore">
+      <nav class="briciole" aria-label="You are here"><a href="../en">Home</a><span aria-hidden="true">/</span><span>Work with us</span></nav>
+      <h1>Work with us</h1>
+      <p>Every season we look for people who love hospitality and life outdoors. Even if you do not see a vacancy, send us your CV.</p>
+    </div>
+  </section>
+
+  <section class="sezione" aria-labelledby="t-cand">
+    <div class="contenitore lavora-layout">
+      <div class="lavora-layout__lato">
+        <p class="occhiello">Open application</p>
+        <h2 class="titolo-l" id="t-cand" data-righe style="margin:0">A season <em>between the pinewood and the sea</em></h2>
+        <p class="lead appare">We work from May to October. We write to you when a role that suits you opens up: we keep the CVs for the whole season.</p>
+        <div class="ruoli-g">
+          <div class="ruolo appare"><img src="../assets/icone/reception.svg" alt=""><strong>Reception</strong><span>Welcome, bookings, languages</span></div>
+          <div class="ruolo appare"><img src="../assets/icone/ristorante.svg" alt=""><strong>Restaurant and bar</strong><span>Waiting staff, kitchen, pizzeria, bar</span></div>
+          <div class="ruolo appare"><img src="../assets/icone/area-spettacoli.svg" alt=""><strong>Entertainment</strong><span>Mini club, sport, evenings</span></div>
+          <div class="ruolo appare"><img src="../assets/icone/casa-mobile.svg" alt=""><strong>Accommodation and campsite</strong><span>Cleaning, maintenance, grounds</span></div>
+        </div>
+      </div>
+
+      <form class="modulo appare" id="modulo" novalidate aria-labelledby="t-mod">
+        <h3 id="t-mod" style="margin:0;font-size:1.4rem;font-weight:900;color:var(--se-fg-title)">Send us your application</h3>
+        <div class="modulo__riga">
+          <label class="campo">First name<input name="nome" autocomplete="given-name" required></label>
+          <label class="campo">Surname<input name="cognome" autocomplete="family-name" required></label>
+        </div>
+        <div class="modulo__riga">
+          <label class="campo">Email<input name="email" type="email" autocomplete="email" required></label>
+          <label class="campo">Phone<input name="telefono" type="tel" autocomplete="tel"></label>
+        </div>
+        <div class="gruppo-c">
+          <span id="t-ruoli">Which role do you see yourself in? More than one is fine</span>
+          <div class="filtro__chips" role="group" aria-labelledby="t-ruoli" data-multi="ruoli">
+            <button type="button" class="chip-f" aria-pressed="false">Reception</button><button type="button" class="chip-f" aria-pressed="false">Waiting staff and bar</button><button type="button" class="chip-f" aria-pressed="false">Kitchen and pizzeria</button><button type="button" class="chip-f" aria-pressed="false">Entertainment and mini club</button><button type="button" class="chip-f" aria-pressed="false">Lifeguard</button><button type="button" class="chip-f" aria-pressed="false">Cleaning</button><button type="button" class="chip-f" aria-pressed="false">Maintenance and grounds</button><button type="button" class="chip-f" aria-pressed="false">Other</button>
+          </div>
+        </div>
+        <div class="gruppo-c">
+          <span id="t-mesi">When are you available?</span>
+          <div class="filtro__chips" role="group" aria-labelledby="t-mesi" data-multi="mesi">
+            <button type="button" class="chip-f" aria-pressed="false">May</button><button type="button" class="chip-f" aria-pressed="false">June</button><button type="button" class="chip-f" aria-pressed="false">July</button><button type="button" class="chip-f" aria-pressed="false">August</button><button type="button" class="chip-f" aria-pressed="false">September</button><button type="button" class="chip-f" aria-pressed="false">October</button>
+          </div>
+        </div>
+        <label class="campo">A couple of lines about you<textarea name="messaggio" placeholder="Experience, languages you speak, whether you need accommodation…"></textarea></label>
+        <label class="caricamento" id="cv">
+          <input type="file" name="cv" accept=".pdf,.doc,.docx">
+          <span class="caricamento__ico"><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></span>
+          <span><strong id="cv-nome">Upload your CV</strong><small>PDF or Word, 5 MB at most. Drag it here or tap to choose it.</small></span>
+        </label>
+        <label class="spunta-c"><input type="checkbox" name="privacy" required><span>I have read the <a href="#">privacy notice</a> and I consent to the processing of my data for staff selection.</span></label>
+        <p class="prenota__errore" id="errore" role="alert" style="margin:0"></p>
+        <button class="btn btn--pieno" type="submit" style="justify-self:start">Send application<svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></button>
+        <div class="modulo__esito" id="esito" hidden></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<div data-piede></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../js/catalogo.js"></script>
+<script src="../js/catalogo-en.js"></script>
+<script src="../js/dati.js"></script>
+<script src="../js/foto-web.js"></script>
+<script src="../js/foto-tag.js"></script>
+<script src="../js/sito.js"></script>
+<script>
+(function () {
+  const f = document.getElementById('modulo');
+  f.querySelectorAll('[data-multi]').forEach(g => g.addEventListener('click', e => {
+    const b = e.target.closest('.chip-f'); if (b) b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
+  }));
+  const cv = document.getElementById('cv'), file = cv.querySelector('input'), nome = document.getElementById('cv-nome');
+  const virgola = document.documentElement.lang === 'en' ? '.' : ',';
+  const mostra = () => { const x = file.files[0]; nome.textContent = x ? `${x.name} · ${(x.size / 1048576).toFixed(1).replace('.', virgola)} MB` : t('Carica il tuo CV'); };
+  file.addEventListener('change', mostra);
+  ['dragenter', 'dragover'].forEach(t => cv.addEventListener(t, e => { e.preventDefault(); cv.classList.add('is-sopra'); }));
+  ['dragleave', 'drop'].forEach(t => cv.addEventListener(t, e => { e.preventDefault(); cv.classList.remove('is-sopra'); }));
+  cv.addEventListener('drop', e => { if (e.dataTransfer.files.length) { file.files = e.dataTransfer.files; mostra(); } });
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const err = document.getElementById('errore'); err.textContent = '';
+    if (!f.nome.value.trim() || !f.cognome.value.trim()) return err.textContent = t('Scrivi nome e cognome.');
+    if (!f.email.validity.valid || !f.email.value) return err.textContent = t('Controlla l’indirizzo email.');
+    if (!file.files[0]) return err.textContent = t('Carica il tuo CV.');
+    if (file.files[0].size > 5 * 1048576) return err.textContent = t('Il CV supera i 5 MB.');
+    if (!f.privacy.checked) return err.textContent = t('Serve il consenso privacy per inviare la candidatura.');
+    const es = document.getElementById('esito'); es.hidden = false;
+    es.textContent = t('Grazie {{nome}}! Abbiamo ricevuto la tua candidatura: ti scriviamo a {{email}} se si apre un posto adatto a te.').replace('{{nome}}', f.nome.value.trim()).replace('{{email}}', f.email.value);
+  });
+})();
+</script>
+</body>
+</html>

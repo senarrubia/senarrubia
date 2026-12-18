@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-radice="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offers · S'Ena Arrubia Camping Village</title>
+<meta name="description" content="Offers at the S'Ena Arrubia campsite: up to 30% off in low season, one free night, -20% if you book by February.">
+<!-- LINGUE:INIZIO -->
+<link rel="canonical" href="https://www.senarrubia.com/en/offers">
+<link rel="alternate" hreflang="it" href="https://www.senarrubia.com/offerte">
+<link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/offers">
+<link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/angebote">
+<link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/offers">
+<!-- LINGUE:FINE -->
+<meta name="robots" content="noindex">
+<!-- BOZZA V2 · richiesta del cliente: «sezione offerte». Testi e date dalla pagina offerte attuale (2026). -->
+<link rel="icon" href="../assets/brand/pittogramma-ufficiale.svg">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/sito.css">
+<link rel="stylesheet" href="../css/v2.css">
+</head>
+<body>
+<div data-testata></div>
+
+<main>
+  <section class="apertura" style="height:62svh">
+    <div class="apertura__img"><img src="../assets/foto/web/camping-village-sena-arrubia-spiaggia-relax-02-2400.webp" width="2400" height="1600" alt="Girl sitting on the sand in the sun" fetchpriority="high" decoding="async"></div>
+    <div class="apertura__corpo contenitore">
+      <nav class="briciole" aria-label="You are here"><a href="../en">Home</a><span aria-hidden="true">/</span><span>Offers</span></nav>
+      <h1>The season's offers</h1>
+      <p>The pool, the beach and the entertainment are always included. Choose when to go: every offer applies to all the accommodation.</p>
+    </div>
+  </section>
+
+  <section class="sezione" aria-labelledby="t-off">
+    <div class="contenitore">
+      <div class="intesta">
+        <div><p class="occhiello">Season <span data-stagione="anno"></span></p><h2 class="titolo-l" id="t-off" data-righe>When it is worth going</h2></div>
+        
+      </div>
+      <div class="offerte-l" id="offerte"></div>
+
+      <div class="sapere" style="margin-top:clamp(40px,5vw,64px)">
+        <div class="appare"><h3><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#spunta"/></svg>Standard</h3><p>If you change your mind you can cancel according to the conditions of the rate.</p></div>
+        <div class="appare is-avviso"><h3><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#info"/></svg>Non-refundable</h3><p>It costs less, but the stay is not refunded if you cancel.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div data-piede></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../js/catalogo.js"></script>
+<script src="../js/catalogo-en.js"></script>
+<script src="../js/dati.js"></script>
+<script>
+(function () {
+  const radice = document.documentElement.getAttribute('data-radice') || '';
+  // la barra va da inizio maggio a fine ottobre
+  const giorno = md => { const [m, d] = md.split('-').map(Number); return (Date.UTC(2027, m - 1, d) - Date.UTC(2027, 4, 1)) / 864e5; };
+  const tot = giorno('10-31');
+  const it = md => { const [m, d] = md.split('-').map(Number); return FORMATO.dataCorta(new Date(2027, m - 1, d)); };
+  const periodo = ([a, b]) => t('dal {{a}} al {{b}}').replace('{{a}}', it(a)).replace('{{b}}', it(b));
+  const ic = n => `<svg class="ic" aria-hidden="true"><use href="${radice}assets/icone/sistemazione.svg#${n}"/></svg>`;
+  document.getElementById('offerte').innerHTML = OFFERTE.map((o, k) => `
+    <article class="offerta appare${k === 0 ? ' offerta--evid' : ''}">
+      <div class="offerta__grande">${o.grande}</div>
+      <div><h3>${o.titolo}</h3><p style="margin-top:6px">${o.testo}</p></div>
+      <div class="barra-st" aria-label="${t('Periodo: {{quando}}').replace('{{quando}}', o.periodi.length === 2 ? t('dal {{a}} al {{b}} e dal {{c}} al {{d}}').replace('{{a}}', it(o.periodi[0][0])).replace('{{b}}', it(o.periodi[0][1])).replace('{{c}}', it(o.periodi[1][0])).replace('{{d}}', it(o.periodi[1][1])) : periodo(o.periodi[0]))}">
+        <div class="barra-st__linea">${o.periodi.map(([a, b]) => `<span class="barra-st__tratto" style="left:${giorno(a) / tot * 100}%;width:${(giorno(b) - giorno(a)) / tot * 100}%"></span>`).join('')}</div>
+        <div class="barra-st__mesi" aria-hidden="true">${[4, 5, 6, 7, 8, 9].map(m => `<span>${FORMATO.meseCorto(m)}</span>`).join('')}</div>
+        <div class="barra-st__date">${o.periodi.map(([a, b]) => `${it(a)} – ${it(b)}`).join(' · ')}</div>
+      </div>
+      <div class="offerta__etichette"><span${o.rimborsabile ? '' : ' class="is-no"'}>${o.rimborsabile ? t('Standard') : t('Non rimborsabile')}</span><span>${o.sotto}</span>${o.entro ? `<span>${t('Prenota entro il {{data}}').replace('{{data}}', o.entro)}</span>` : ''}</div>
+      <div class="offerta__piede"><a class="btn ${k === 0 ? 'btn--bianco' : 'btn--pieno'}" href="${MOTORE.link()}" target="_blank" rel="noopener">${t('Prenota con l’offerta')} ${ic('freccia')}</a></div>
+    </article>`).join('');
+  if (window.gsap && !matchMedia('(prefers-reduced-motion: reduce)').matches)
+    addEventListener('load', () => gsap.utils.toArray('.barra-st__tratto').forEach(t => gsap.from(t, { scaleX: 0, transformOrigin: 'left', duration: 1.1, ease: 'power3.inOut', scrollTrigger: { trigger: t, start: 'top 85%' } })));
+})();
+</script>
+<script src="../js/foto-web.js"></script>
+<script src="../js/foto-tag.js"></script>
+<script src="../js/sito.js"></script>
+</body>
+</html>

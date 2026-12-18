@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="de" data-radice="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Platzplan · S'Ena Arrubia Camping Village</title>
+<meta name="description" content="Der Plan des Campingplatzes S'Ena Arrubia: die vier Zonen, der Pool, die Einrichtungen, die Dog Area und der Strand.">
+<!-- LINGUE:INIZIO -->
+<link rel="canonical" href="https://www.senarrubia.com/de/platzplan">
+<link rel="alternate" hreflang="it" href="https://www.senarrubia.com/mappa">
+<link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/map">
+<link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/platzplan">
+<link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/map">
+<!-- LINGUE:FINE -->
+<meta name="robots" content="noindex">
+<!-- BOZZA V2 · richiesta del cliente: «mappa del campeggio» -->
+<link rel="icon" href="../assets/brand/pittogramma-ufficiale.svg">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/sito.css">
+<link rel="stylesheet" href="../css/v2.css">
+</head>
+<body class="pagina-chiara">
+<div data-testata></div>
+
+<main>
+  <section class="contenitore" style="padding-top:calc(var(--testata-h) + 36px)">
+    <nav class="briciole" aria-label="Sie sind hier" style="color:var(--se-fg-muted)"><a href="../de">Startseite</a><span aria-hidden="true">/</span><span>Platzplan</span></nav>
+    <div class="intesta" style="margin-bottom:28px">
+      <div>
+        <p class="occhiello">Sich orientieren</p>
+        <h1 class="titolo-xl" data-righe style="margin-bottom:12px">Der Plan <em>des Campingplatzes</em></h1>
+        <p class="sotto-titolo">Das Meer im Westen, die Flamingolagune im Osten, der Pinienwald dazwischen.<br>Tippen Sie auf eine Einrichtung, um sie auf dem Plan zu sehen.</p>
+      </div>
+      <a class="btn btn--linea" href="../assets/documenti/mappa-2027.pdf" target="_blank" rel="noopener">Als PDF herunterladen<svg class="ic" aria-hidden="true" style="transform:rotate(90deg)"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></a>
+    </div>
+
+    <div class="filtri-mappa" id="filtri" role="group" aria-label="Was suchen Sie"></div>
+    <div class="mappa-int" id="mappa"></div>
+    <p class="sotto-titolo" style="margin-top:12px;font-size:var(--se-fs-small)">Auf dem Telefon lässt sich der Plan seitlich verschieben.</p>
+  </section>
+
+  <section class="sezione" aria-labelledby="t-zone" style="padding-top:clamp(60px,8vw,100px)">
+    <div class="contenitore">
+      <div class="intesta">
+        <div><p class="occhiello">Die Zonen</p><h2 class="titolo-l" id="t-zone" data-righe>Wo Sie schlafen, und was Sie <em>am nächsten</em> haben</h2></div>
+        <a class="link-freccia appare" href="../de/stellplaetze">Wählen Sie Ihren Stellplatz<svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></a>
+      </div>
+      <div class="porte" id="zone" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))"></div>
+    </div>
+  </section>
+
+</main>
+
+<div data-piede></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../js/catalogo.js"></script>
+<script src="../js/catalogo-de.js"></script>
+<script src="../js/dati.js"></script>
+<script src="../js/foto-web.js"></script>
+<script src="../js/foto-tag.js"></script>
+<script src="../js/mappa.js"></script>
+<script>
+(function () {
+  const M = MAPPA;
+  const radice = document.documentElement.getAttribute('data-radice') || '';
+  const bott = ([id, nome, icona]) => `<button type="button" data-cerca="${id}" aria-pressed="false"><img src="${radice}assets/icone/${icona}.svg" alt="">${nome}</button>`;
+  const $f = document.getElementById('filtri');
+  $f.innerHTML = Object.entries(M.gruppi).map(([g, titolo]) =>
+    `<div class="filtri-mappa__riga"><h3>${titolo}</h3><div class="legenda-f">${M.servizi.filter(s => s[3] === g).map(bott).join('')}</div></div>`).join('');
+
+  const $z = document.getElementById('zone');
+  $z.innerHTML = ZONE.map(z => `
+    <button type="button" class="porta appare" data-zona-c="${z.n}" style="text-align:left;font:inherit;cursor:pointer">
+      <div class="porta__corpo">
+        <h3 style="display:flex;gap:10px;align-items:center"><i style="width:20px;height:20px;border-radius:50%;border:2px solid var(--se-cotto);background:var(--zona-${z.n})"></i>${z.nome}</h3>
+        <p>${z.dove}</p><p><strong style="color:var(--se-fg)">${z.ospita}</strong></p>
+        <ul class="vicino">${z.vicino.map(v => `<li>${v}</li>`).join('')}</ul>
+      </div>
+    </button>`).join('');
+
+  const mappa = montaMappa(document.getElementById('mappa'), { punti: true, sizes: '(max-width: 760px) 230vw, 1200px', lazy: false, fetchpriority: 'high' });
+  const premi = id => {
+    document.querySelectorAll('[data-cerca]').forEach(b => b.setAttribute('aria-pressed', b.dataset.cerca === id));
+    mappa.mostra(id); mappa.zona(null);
+  };
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-cerca]');
+    if (b) premi(b.getAttribute('aria-pressed') === 'true' ? null : b.dataset.cerca);
+    const za = e.target.closest('#mappa .zona-area');
+    if (za) { premi(null); mappa.zona(+za.dataset.zona); }
+    const z = e.target.closest('[data-zona-c]');
+    if (z) { premi(null); mappa.zona(+z.dataset.zonaC); window.lenis ? lenis.scrollTo('#mappa', { offset: -140 }) : document.getElementById('mappa').scrollIntoView({ block: 'center' }); }
+  });
+})();
+</script>
+<script src="../js/sito.js"></script>
+</body>
+</html>

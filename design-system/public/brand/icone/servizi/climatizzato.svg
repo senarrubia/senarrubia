@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Sala climatizzata">
+  <title>Sala climatizzata</title>
+  <path d="M4 9 H44 A3 3 0 0 1 47 12 V24 A3 3 0 0 1 44 27 H4 A3 3 0 0 1 1 24 V12 A3 3 0 0 1 4 9 Z" fill="#FFFDFE" stroke="#A03D35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M36 9 H44 A3 3 0 0 1 47 12 V24 A3 3 0 0 1 44 27 H36 Z" fill="#EFDDD7"/>
+  <path d="M4 9 H44 A3 3 0 0 1 47 12 V24 A3 3 0 0 1 44 27 H4 A3 3 0 0 1 1 24 V12 A3 3 0 0 1 4 9 Z" fill="none" stroke="#A03D35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6 21 H42 V27 H6 Z" fill="#DA604D" stroke="#A03D35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M9 24 H39" fill="none" stroke="#FFFDFE" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="41" cy="14" r="1.6" fill="#67C9D9" stroke="#A03D35" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M10 32 C8 35 12 37 10 40 M24 32 C22 35 26 37 24 40 M38 32 C36 35 40 37 38 40" fill="none" stroke="#67C9D9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

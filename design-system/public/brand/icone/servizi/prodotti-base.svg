@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Prodotti base">
+  <title>Prodotti base</title>
+  <path d="M10 10 H38 L40 44 H8 Z" fill="#DA604D" stroke="#A03D35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M31 10 H38 L40 44 H32 Z" fill="#CD5748"/>
+  <path d="M10 10 H38 L40 44 H8 Z" fill="none" stroke="#A03D35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10 4 H38 V10 H10 Z" fill="#CD5748" stroke="#A03D35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14 7 H34" fill="none" stroke="#FFFDFE" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15 18 H33 A3 3 0 0 1 36 21 V33 A3 3 0 0 1 33 36 H15 A3 3 0 0 1 12 33 V21 A3 3 0 0 1 15 18 Z" fill="#FFFDFE" stroke="#A03D35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="16" y="21" width="3.2" height="9" rx="1" transform="rotate(-25 17.6 25.5)" fill="#EDB187" stroke="#A03D35" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="22" y="23" width="3.2" height="9" rx="1" transform="rotate(20 23.6 27.5)" fill="#EDB187" stroke="#A03D35" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="28" y="21" width="3.2" height="9" rx="1" transform="rotate(-15 29.6 25.5)" fill="#EDB187" stroke="#A03D35" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="19" y="26" width="3.2" height="8" rx="1" transform="rotate(60 20.6 30)" fill="#FCC899" stroke="#A03D35" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M16 40 H32" fill="none" stroke="#FFFDFE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

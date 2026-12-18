@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en" data-radice="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S'Ena Arrubia Camping Village · Arborea, Sardinia</title>
+<meta name="description" content="Campsite in the pinewood of Arborea, a few steps from the sea and the flamingo oasis. Mobile homes, lodge tents and pitches.">
+<!-- LINGUE:INIZIO -->
+<link rel="canonical" href="https://www.senarrubia.com/en">
+<link rel="alternate" hreflang="it" href="https://www.senarrubia.com/">
+<link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en">
+<link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de">
+<link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en">
+<!-- LINGUE:FINE -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/brand/pittogramma-ufficiale.svg">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/sito.css">
+<link rel="stylesheet" href="../css/v2.css">
+</head>
+<body>
+<div data-testata></div>
+
+<main>
+  <!-- HERO ------------------------------------------------------------->
+  <section class="hero" aria-label="S'Ena Arrubia">
+    <div class="hero__media">
+      <video muted loop playsinline preload="auto" aria-hidden="true" poster="../assets/video/camping-village-sena-arrubia-hero-poster.jpg">
+        <source src="../assets/video/camping-village-sena-arrubia-hero.mp4" type="video/mp4" media="(min-width: 761px)">
+      </video>
+      <div class="hero__foto" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 760px)" srcset="../assets/foto/web/spiaggia-drone-2400.webp">
+          <img alt="The sea of Marina di Arborea seen from above" width="2400" height="1797" decoding="async" fetchpriority="high">
+        </picture>
+        <picture>
+          <source media="(max-width: 760px)" srcset="../assets/foto/web/camping-village-sena-arrubia-campeggio-pineta-casette-01-2400.webp">
+          <img alt="The mobile homes in the shade of the pinewood" width="2400" height="1264" decoding="async">
+        </picture>
+        <picture>
+          <source media="(max-width: 760px)" srcset="../assets/foto/web/camping-village-sena-arrubia-oasi-fenicotteri-01-2400.webp">
+          <img alt="Flamingos in the lagoon of the oasis" width="2400" height="1350" decoding="async">
+        </picture>
+        <picture>
+          <source media="(max-width: 760px)" srcset="../assets/foto/web/piscina-2400.webp">
+          <img alt="The campsite pool" width="2400" height="1348" decoding="async">
+        </picture>
+      </div>
+      <div class="hero__velo" aria-hidden="true"></div>
+    </div>
+    <div class="hero__corpo contenitore">
+      <h1 class="hero__titolo">Immersed<br><em>in a natural oasis</em></h1>
+      <p class="hero__sotto"><img src="../assets/brand/sole-bianco.svg" alt="">Camping Village in Arborea, Sardinia</p>
+    </div>
+    <button type="button" class="hero__video" aria-label="Pause the video">
+      <svg class="ic hero__video-pausa" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <svg class="ic hero__video-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5v11l9-5.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    </button>
+
+    <!-- V2 · info che ruotano (rif. campingpiomboni.it): la data di apertura per prima -->
+    <aside class="hero__stagione ruota" data-stagione-box aria-label="Season information" aria-live="off">
+      <div class="ruota__voci">
+        <div data-voce><span class="ruota__eti">Season <span data-stagione="anno"></span></span><span class="ruota__grande">From <span data-stagione="apertura"></span><br><em>to <span data-stagione="chiusura"></span></em></span><span class="ruota__sotto" data-stagione="conto"></span></div>
+        <div data-voce><span class="ruota__eti">Book early</span><span class="ruota__grande">-20%<br><em>by 28 February</em></span><span class="ruota__sotto">Stays of at least 7 nights in summer</span></div>
+        <div data-voce><span class="ruota__eti">In the centuries-old pinewood</span><span class="ruota__grande">Direct access<br><em>to the sea</em></span><span class="ruota__sotto">The sandy beach is a few steps away</span></div>
+        <div data-voce><span class="ruota__eti">On holiday with your dog</span><span class="ruota__grande">Dog Beach<br><em>and Dog Area</em></span><span class="ruota__sotto">Dog Area: over 500 metres in the pinewood, all for them</span></div>
+      </div>
+      <div class="ruota__piede"><span class="ruota__punti" aria-hidden="true"><i class="is-attivo"></i><i></i><i></i><i></i></span><button type="button" class="ruota__avanti" aria-label="Next information"><svg class="ic"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></button></div>
+    </aside>
+    <span class="hero__scorri" aria-hidden="true"></span>
+  </section>
+
+  <!-- BARRA PRENOTA: collegata al motore MyGuestCare ---------------------->
+  <form class="prenota" data-prenota novalidate aria-label="Check availability">
+    <label class="prenota__campo">
+      <span class="prenota__etichetta"><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#arrivo"/></svg>Arrival</span>
+      <input type="date" data-arrivo required>
+    </label>
+    <label class="prenota__campo">
+      <span class="prenota__etichetta"><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#partenza"/></svg>Departure</span>
+      <input type="date" data-partenza required>
+    </label>
+    <div class="prenota__campo">
+      <span class="prenota__etichetta"><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#persone"/></svg>Guests</span>
+      <button type="button" class="prenota__ospiti" data-apri-ospiti aria-expanded="false" data-riassunto>2 adults</button>
+      <div class="prenota__pop" role="group" aria-label="Guests">
+        <div class="contatore" data-conta="adulti">
+          <span class="contatore__nome">Adults<small>Aged 18 and over</small></span>
+          <span class="contatore__ctrl"><button type="button" class="tondo" data-meno aria-label="Fewer adults"><svg class="ic"><use href="../assets/icone/sistemazione.svg#meno"/></svg></button><output>2</output><button type="button" class="tondo" data-piu aria-label="More adults"><svg class="ic"><use href="../assets/icone/sistemazione.svg#piu"/></svg></button></span>
+        </div>
+        <div class="contatore" data-conta="bambini">
+          <span class="contatore__nome">Children<small>Aged 0 to 17</small></span>
+          <span class="contatore__ctrl"><button type="button" class="tondo" data-meno aria-label="Fewer children"><svg class="ic"><use href="../assets/icone/sistemazione.svg#meno"/></svg></button><output>0</output><button type="button" class="tondo" data-piu aria-label="More children"><svg class="ic"><use href="../assets/icone/sistemazione.svg#piu"/></svg></button></span>
+        </div>
+        <div class="eta-bimbi" data-eta hidden></div>
+      </div>
+    </div>
+    <button class="btn btn--pieno" type="submit">Check availability</button>
+    <p class="prenota__errore" data-errore role="alert"></p>
+  </form>
+
+  <!-- MANIFESTO ---------------------------------------------------------->
+  <section class="manifesto contenitore">
+    <img class="manifesto__icona appare" src="../assets/brand/pittogramma-ufficiale.svg" alt="">
+    <p class="manifesto__testo">A campsite in the pinewood of Arborea, a few steps from the sea, where in the morning you have breakfast in the company of the flamingos.</p>
+    <div class="manifesto__cifre">
+      <div class="appare"><strong data-conta-a="2" data-suffisso=" minutes">2 minutes</strong><span>on foot, and you are already on the beach</span></div>
+      <div class="appare"><strong data-conta-a="120000" data-suffisso=" m²">120.000 m²</strong><span>of pinewood, so you are always in the shade</span></div>
+      <div class="appare"><strong>100+ species</strong><span>in the protected flamingo oasis, right next to you</span></div>
+    </div>
+  </section>
+
+  <!-- V2 · LA STAGIONE IN GRANDE ------------------------------------------>
+  <section class="sezione sezione--acqua" aria-labelledby="t-stag">
+    <div class="contenitore stagione-g">
+      <div>
+        <p class="occhiello">Season <span data-stagione="anno"></span></p>
+        <div class="stagione-g__date" data-stagione-box>
+          <div class="stagione-g__data appare"><small>We open on</small><strong data-stagione="apertura"></strong></div>
+          <span class="stagione-g__freccia appare" aria-hidden="true"><svg class="ic"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></span>
+          <div class="stagione-g__data appare"><small>We close on</small><strong data-stagione="chiusura"></strong></div>
+        </div>
+        <p class="stagione-g__conto appare"><strong data-stagione="giorni"></strong> days to reopening. The best dates are being booked now.</p>
+      </div>
+      <div class="appare">
+        <h2 class="titolo-l" id="t-stag" data-righe>Every month has <em>its own campsite</em></h2>
+        <p class="lead" style="margin-bottom:28px">May and September for nature and quiet, July and August for the pool and the entertainment. In low season up to 30% less.</p>
+        <a class="btn btn--scuro" href="../en/offers">See the offers<svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALLOGGI IN ORIZZONTALE ---------------------------------------->
+  <section class="orizzontale sezione--sabbia" aria-labelledby="t-sist">
+    <div class="orizzontale__schermo">
+      <div class="contenitore intesta">
+        <div>
+          <p class="occhiello">Where to sleep</p>
+          <h2 class="titolo-xl" id="t-sist" data-righe>Mobile homes and tents,<br><em>in the shade of the pines</em></h2>
+        </div>
+        <div class="orizzontale__lato appare">
+          <p>Mobile homes and lodge tents of different types, where you are surrounded by the scents of the pinewood, a few steps from the sea.</p>
+          <a class="link-freccia" href="../en/accommodation">Compare them all<svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></a>
+        </div>
+      </div>
+      <div class="orizzontale__vetrina"><div class="orizzontale__binario" id="binario"></div></div>
+    </div>
+  </section>
+
+  <!-- PIAZZOLE (subito dopo «Dove dormire») ------------------------------->
+  <section class="sezione" aria-labelledby="t-piaz">
+    <div class="contenitore">
+      <div class="intesta">
+        <div><p class="occhiello">Pitches</p><h2 class="titolo-xl" id="t-piaz" data-righe>With a tent, a caravan <em>or a motorhome</em></h2></div>
+        <div class="appare">
+          <p class="sotto-titolo">Three pitch sizes, in the shade of the pinewood and with electricity. Tell us what you travel with and we’ll show you the one that suits you.</p>
+          <a class="link-freccia" href="../en/pitches" style="margin-top:14px">Find your pitch<svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></a>
+        </div>
+      </div>
+      <div class="taglie taglie--home" id="taglie-home"></div>
+    </div>
+  </section>
+
+  <!-- PANNELLI: MARE, PINETA, OASI --------------------------------------->
+  <section class="pannelli" aria-label="The place">
+    <article class="pannello">
+      <div class="pannello__img"><img src="../assets/foto/web/camping-village-sena-arrubia-oasi-fenicotteri-volo-01-2400.webp" width="2400" height="1600" alt="Flamingos in flight in the sunset sky" loading="lazy" decoding="async"></div>
+      <div class="pannello__corpo">
+        <span class="pannello__num">01 — THE OASIS</span>
+        <h2>The flamingo oasis</h2>
+        <p>The salt lagoon of a nature oasis, surrounded by paths in the greenery, where you can watch the flamingos.</p>
+        <div class="pannello__icone"><img src="../assets/icone/bird-watching.svg" alt="Bird watching"></div>
+      </div>
+    </article>
+    <article class="pannello pannello--pineta">
+      <div class="pannello__img"><img src="../assets/foto/web/camping-village-sena-arrubia-campeggio-pineta-casette-01-2400.webp" width="2400" height="1264" alt="Little wooden houses in the pinewood" loading="lazy" decoding="async"></div>
+      <div class="pannello__corpo">
+        <span class="pannello__num">02 — THE PINEWOOD</span>
+        <h2>In the shade of the pinewood</h2>
+        <p>Mobile homes, tents and pitches stand in the shade of the pinewood. Forget the car: the sea is a few steps away.</p>
+        <div class="pannello__icone"><img src="../assets/icone/casa-mobile.svg" alt="Mobile homes"><img src="../assets/icone/tenda-lodge.svg" alt="Lodge tents"><img src="../assets/icone/barbecue.svg" alt="Barbecue"></div>
+      </div>
+    </article>
+    <article class="pannello pannello--mare">
+      <div class="pannello__img"><img src="../assets/foto/web/camping-village-sena-arrubia-spiaggia-passerella-01-2400.webp" width="2400" height="1798" alt="Wooden boardwalk through the dunes, leading to the white beach and the turquoise sea" loading="lazy" decoding="async"></div>
+      <div class="pannello__corpo">
+        <span class="pannello__num">03 — THE SEA</span>
+        <h2>A long sandy beach</h2>
+        <p>The Marina di Arborea, in front of the campsite: soft sand, sunsets over the sea and a stretch of beach set aside for dogs.</p>
+        <div class="pannello__icone"><img src="../assets/icone/spiaggia-cani.svg" alt="Beach for dogs"><img src="../assets/icone/beach-tennis-volley.svg" alt="Beach volleyball"></div>
+      </div>
+    </article>
+  </section>
+
+  <!-- SERVIZI ------------------------------------------------------------>
+  <section class="sezione" aria-labelledby="t-serv">
+    <div class="contenitore servizi-g">
+      <div style="position:relative">
+        <div class="servizi-g__foto tenda-img" data-parallasse><img src="../assets/foto/web/camping-village-sena-arrubia-piscina-drone-pineta-01-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-piscina-drone-pineta-01-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-piscina-drone-pineta-01-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-piscina-drone-pineta-01-2400.webp 2400w" sizes="(max-width: 900px) 322px, 1700px" width="2400" height="1714" alt="Pool and pinewood from above" loading="lazy" decoding="async"></div>
+        <div class="servizi-g__foto-2 appare"><img src="../assets/foto/web/camping-village-sena-arrubia-piscina-01-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-piscina-01-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-piscina-01-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-piscina-01-2400.webp 2400w" sizes="(max-width: 900px) 75vw, 500px" width="2400" height="1237" alt="Pool and pinewood in full sun" loading="lazy" decoding="async"></div>
+      </div>
+      <div>
+        <p class="occhiello">Services</p>
+        <h2 class="titolo-xl" id="t-serv" data-righe>Everything around<br><em>you</em></h2>
+        <p class="lead appare">An outdoor pool, the restaurant-pizzeria, the bar, sport and entertainment for adults and children. All close to your accommodation, without leaving the campsite.</p>
+        <ul class="servizi-l">
+          <li class="appare"><img src="../assets/icone/piscina.svg" alt=""><span>Pool<small>Included in the stay, with the solarium</small></span></li>
+          <li class="appare"><img src="../assets/icone/ristorante.svg" alt=""><span>Restaurant pizzeria<small>Local cooking, from the land and the sea</small></span></li>
+          <li class="appare"><img src="../assets/icone/area-spettacoli.svg" alt=""><span>Entertainment<small>Mini club from age 6 and evenings by the pool</small></span></li>
+          <li class="appare"><img src="../assets/icone/campo-calcio.svg" alt=""><span>Sport<small>Five-a-side football, beach volleyball and a play area for the younger children</small></span></li>
+          <li class="appare"><img src="../assets/icone/corner-shop.svg" alt=""><span>Minimarket and bazaar<small>Everyday shopping a few steps away</small></span></li>
+        </ul>
+        <a class="btn btn--scuro appare" href="../en/services">All the services<svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- V2 · TRE PORTE: info utili, mappa, offerte ---------------------------->
+  <section class="sezione sezione--chiara" aria-labelledby="t-porte">
+    <div class="contenitore">
+      <div class="intesta">
+        <div><p class="occhiello">Before you set off</p><h2 class="titolo-xl" id="t-porte" data-righe>Everything you need <em>to get organised</em></h2></div>
+        <p class="sotto-titolo appare">The campsite rules, the map with all the services and the offers of the season.</p>
+      </div>
+      <div class="porte">
+        <a class="porta appare" href="../en/useful-info">
+          <div class="porta__img"><img src="../assets/foto/web/camping-village-sena-arrubia-campeggio-segnaletica-01-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-campeggio-segnaletica-01-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-segnaletica-01-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-segnaletica-01-2400.webp 2400w" sizes="(max-width: 900px) 100vw, 460px" width="2400" height="1350" alt="Wooden signs for the beach, sport and the motorhome service point" loading="lazy" decoding="async"></div>
+          <div class="porta__corpo"><h3>Useful info</h3><p>Arrival and departure, quiet hours, animals, pool and waste sorting: the rules in brief, with the campsite rules as a PDF.</p><span class="link-freccia">Read the useful info<svg class="ic"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></span></div>
+        </a>
+        <a class="porta appare" href="../en/map">
+          <div class="porta__img"><img src="../img/web/mappa-1600.webp" srcset="../img/web/mappa-800.webp 800w, ../img/web/mappa-1600.webp 1600w, ../img/web/mappa-2400.webp 2400w" sizes="(max-width: 900px) 100vw, 460px" width="3307" height="1850" alt="" loading="lazy" decoding="async" style="object-position:55% 50%"></div>
+          <div class="porta__corpo"><h3>The campsite map</h3><p>The four zones, the pool, the services, the Dog Area: tap a service to find it on the map.</p><span class="link-freccia">Open the map<svg class="ic"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></span></div>
+        </a>
+        <a class="porta appare" href="../en/offers">
+          <div class="porta__img"><img src="../assets/foto/web/camping-village-sena-arrubia-spiaggia-relax-02-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-spiaggia-relax-02-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-spiaggia-relax-02-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-spiaggia-relax-02-2400.webp 2400w" sizes="(max-width: 900px) 100vw, 460px" width="2400" height="1600" alt="Girl sitting on the sand in the sun" loading="lazy" decoding="async"></div>
+          <div class="porta__corpo"><h3>This season's offers</h3><p>Up to 30% off in low season, one night free in summer, -20% if you book by February.</p><span class="link-freccia">See the offers<svg class="ic"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PET ---------------------------------------------------------------->
+  <section class="sezione sezione--cotto" aria-labelledby="t-pet">
+    <span class="se-archi se-archi--bs" style="--se-archi-d:560px;opacity:.1" aria-hidden="true"></span>
+    <div class="contenitore pet">
+      <div class="pet__testo">
+        <p class="occhiello">On holiday with your dog</p>
+        <h2 class="titolo-xl" id="t-pet" data-righe>On holiday with your <em>four-legged friend</em></h2>
+        <p class="lead appare">For us every domestic animal is part of the family. Shaded and fenced spaces, paths in the greenery and a beach where they can run and swim.</p>
+        <a class="btn btn--bianco appare" href="../en/useful-info#animali">Rules for pets<svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></a>
+      </div>
+      <div class="pet__card">
+        <div class="pet__voce appare"><img src="../assets/icone/spiaggia-cani.svg" alt=""><strong>Dog Beach</strong><span>A long stretch of beach with free access for dogs.</span></div>
+        <div class="pet__voce appare"><img src="../assets/icone/area-cani.svg" alt=""><strong>Dog Area</strong><span>Over 500 metres in the pinewood, all for them.</span></div>
+        <div class="pet__voce appare"><img src="../assets/icone/doccia-cani.svg" alt=""><strong>Dog shower</strong><span>At the beach exit and inside the campsite.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- V2 · PERCHÉ SCEGLIERCI (rif. campingpiomboni.it, fondo pagina) -------->
+  <section class="sezione" aria-labelledby="t-forza">
+    <div class="contenitore">
+      <div class="intesta">
+        <div><p class="occhiello">Why S'Ena Arrubia</p><h2 class="titolo-xl" id="t-forza" data-righe>Made for those who seek <em>calm and nature</em></h2></div>
+        <p class="sotto-titolo appare">A three-star campsite, simple and well kept, in the centre of the west coast of Sardinia.</p>
+      </div>
+      <div class="forza">
+        <article class="forza__voce forza__voce--larga appare"><img src="../assets/foto/web/camping-village-sena-arrubia-campeggio-relax-amaca-01-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-campeggio-relax-amaca-01-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-relax-amaca-01-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-relax-amaca-01-2400.webp 2400w" sizes="(max-width: 900px) 160vw, 840px" width="2400" height="1350" alt="Boy reading in a hammock" loading="lazy" decoding="async"><div class="forza__corpo"><span class="forza__num">01</span><h3>Relax in nature</h3><p>A centuries-old pinewood, always in the shade, the flamingo lagoon on one side and the sea on the other.</p></div></article>
+        <article class="forza__voce appare"><img src="../assets/foto/web/camping-village-sena-arrubia-esperienze-piscina-famiglia-01-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-esperienze-piscina-famiglia-01-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-esperienze-piscina-famiglia-01-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-esperienze-piscina-famiglia-01-2400.webp 2400w" sizes="(max-width: 600px) 160vw, (max-width: 900px) 620px, 760px" width="2400" height="1350" alt="Dad and little girl in the pool" loading="lazy" decoding="async"><div class="forza__corpo"><span class="forza__num">02</span><h3>Perfect for families</h3><p>Pool, children's play area, mini club from age 6 and cars left outside: the children move around safely.</p></div></article>
+        <article class="forza__voce appare"><img src="../assets/foto/web/camping-village-sena-arrubia-esperienze-coppia-spiaggia-01-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-esperienze-coppia-spiaggia-01-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-esperienze-coppia-spiaggia-01-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-esperienze-coppia-spiaggia-01-2400.webp 2400w" sizes="(max-width: 600px) 160vw, (max-width: 900px) 620px, 760px" width="2400" height="1350" alt="Couple on the boardwalk towards the beach" loading="lazy" decoding="async"><div class="forza__corpo"><span class="forza__num">03</span><h3>The sea a few steps away</h3><p>Direct access to a long sandy beach, with a stretch for dogs.</p></div></article>
+        <article class="forza__voce appare"><img src="../assets/foto/web/camping-village-sena-arrubia-esperienze-coppia-casa-01-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-esperienze-coppia-casa-01-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-esperienze-coppia-casa-01-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-esperienze-coppia-casa-01-2400.webp 2400w" sizes="(max-width: 600px) 160vw, (max-width: 900px) 620px, 760px" width="2400" height="1350" alt="Couple on the mobile home veranda" loading="lazy" decoding="async"><div class="forza__corpo"><span class="forza__num">04</span><h3>Homes in the pinewood</h3><p>Mobile homes and lodge tents with a private bathroom and a veranda, among the trees.</p></div></article>
+        <article class="forza__voce appare"><img src="../assets/foto/web/camping-village-sena-arrubia-oasi-birdwatching-01-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-oasi-birdwatching-01-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-oasi-birdwatching-01-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-oasi-birdwatching-01-2400.webp 2400w" sizes="(max-width: 600px) 160vw, (max-width: 900px) 620px, 760px" width="2400" height="1350" alt="Man watching the oasis with binoculars" loading="lazy" decoding="async"><div class="forza__corpo"><span class="forza__num">05</span><h3>In west-central Sardinia</h3><p>From here you reach the Sinis, the Costa Verde and Oristano in a short time.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOVE SIAMO --------------------------------------------------------->
+  <section class="sezione sezione--acqua" id="dove" aria-labelledby="t-dove">
+    <div class="contenitore dove">
+      <div class="dove__foto tenda-img" data-parallasse><img src="../assets/foto/web/camping-village-sena-arrubia-campeggio-drone-oasi-02-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-campeggio-drone-oasi-02-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-drone-oasi-02-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-drone-oasi-02-2400.webp 2400w" sizes="(max-width: 860px) 416px, 1700px" width="2400" height="1797" alt="Campsite, lagoon and countryside from above" loading="lazy" decoding="async"></div>
+      <div>
+        <p class="occhiello">Location</p>
+        <h2 class="titolo-xl" id="t-dove" data-righe>Arborea, on the <em>west coast of Sardinia</em></h2>
+        <p class="lead appare">You can get here by car, motorbike, motorhome or bicycle.<br>Once near Oristano or Arborea, follow the satnav, or contact us for more information.</p>
+        <ul class="contatti">
+          <li class="appare"><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#luogo"/></svg>Strada 29 Ovest, 09092 Arborea (OR)</li>
+          <li class="appare"><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#telefono"/></svg><a href="tel:+390783809011">+39 0783 809011</a></li>
+          <li class="appare"><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#mail"/></svg><a href="mailto:booking@senarrubia.com">booking@senarrubia.com</a></li>
+        </ul>
+        <a class="btn btn--scuro appare" href="https://maps.google.com/?q=S'Ena+Arrubia+Camping+Arborea" target="_blank" rel="noopener">Directions<svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sezione sezione--acqua" aria-labelledby="t-galleria-home">
+    <div class="contenitore">
+      <div class="intesta">
+        <div>
+          <p class="occhiello">The campsite</p>
+          <h2 class="titolo-l" id="t-galleria-home" data-righe>A stroll through the pinewood</h2>
+        </div>
+      </div>
+      <div class="galleria-cani galleria-cani--3 appare">
+        <div class="galleria-cani__foto"><img src="../assets/foto/web/camping-village-sena-arrubia-campeggio-drone-piscina-01-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-campeggio-drone-piscina-01-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-drone-piscina-01-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-drone-piscina-01-2400.webp 2000w" sizes="(max-width: 900px) 50vw, 480px" width="2000" height="1125" alt="View from above of the pool and the sports fields" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="../assets/foto/web/camping-village-sena-arrubia-campeggio-relax-amaca-01-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-campeggio-relax-amaca-01-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-relax-amaca-01-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-relax-amaca-01-2400.webp 2400w" sizes="(max-width: 900px) 50vw, 480px" width="2400" height="1350" alt="Boy reading in a hammock" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="../assets/foto/web/camping-village-sena-arrubia-campeggio-viale-case-mobili-01-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-campeggio-viale-case-mobili-01-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-viale-case-mobili-01-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-viale-case-mobili-01-2400.webp 2400w" sizes="(max-width: 900px) 50vw, 480px" width="2400" height="1355" alt="Mobile homes along an avenue in the pinewood" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="../assets/foto/web/camping-village-sena-arrubia-piazzole-camper-fila-01-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-piazzole-camper-fila-01-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-piazzole-camper-fila-01-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-piazzole-camper-fila-01-2400.webp 2400w" sizes="(max-width: 900px) 50vw, 480px" width="2400" height="1348" alt="Motorhomes in a row under the pines" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="../assets/foto/web/camping-village-sena-arrubia-campeggio-case-mobili-01-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-campeggio-case-mobili-01-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-case-mobili-01-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-case-mobili-01-2400.webp 2400w" sizes="(max-width: 900px) 50vw, 480px" width="2400" height="1600" alt="Mobile homes with a veranda among the pines" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="../assets/foto/web/camping-village-sena-arrubia-piazzole-tende-01-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-piazzole-tende-01-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-piazzole-tende-01-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-piazzole-tende-01-2400.webp 2000w" sizes="(max-width: 900px) 50vw, 480px" width="2000" height="1333" alt="Avenue between tents and cabins in the pinewood" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="../assets/foto/web/camping-village-sena-arrubia-piazzole-camper-04-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-piazzole-camper-04-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-piazzole-camper-04-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-piazzole-camper-04-2400.webp 2000w" sizes="(max-width: 900px) 50vw, 480px" width="2000" height="1333" alt="Motorhome pitches under the tall pines" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="../assets/foto/web/camping-village-sena-arrubia-campeggio-case-mobili-02-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-campeggio-case-mobili-02-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-case-mobili-02-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-campeggio-case-mobili-02-2400.webp 2400w" sizes="(max-width: 900px) 50vw, 480px" width="2400" height="1600" alt="Mobile homes with a wooden veranda in the pinewood" loading="lazy" decoding="async"></div>
+        <div class="galleria-cani__foto"><img src="../assets/foto/web/camping-village-sena-arrubia-casa-fenicottero-plus-esterno-02-1600.webp" srcset="../assets/foto/web/camping-village-sena-arrubia-casa-fenicottero-plus-esterno-02-800.webp 800w, ../assets/foto/web/camping-village-sena-arrubia-casa-fenicottero-plus-esterno-02-1600.webp 1600w, ../assets/foto/web/camping-village-sena-arrubia-casa-fenicottero-plus-esterno-02-2400.webp 2400w" sizes="(max-width: 900px) 100vw, 480px" width="2400" height="1403" alt="Fenicottero Plus: outside with a covered veranda" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div data-piede></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../js/catalogo.js"></script>
+<script src="../js/catalogo-en.js"></script>
+<script src="../js/dati.js"></script>
+<script src="../js/foto-web.js"></script>
+<script src="../js/foto-tag.js"></script>
+<script>
+  // Card degli alloggi per il binario orizzontale
+  const radice = document.documentElement.getAttribute('data-radice') || '';
+  document.getElementById('binario').innerHTML = ALLOGGI.map(s => `
+    <a class="card-s" href="${s.pagina ? pagina(s.pagina) : pagina('alloggi') + '#' + s.id}">
+      ${fotoWeb(s.foto, s.alt, fotoSizes(s.foto, 'card'))}
+      <span class="card-s__vai" aria-hidden="true"><svg class="ic"><use href="${radice}assets/icone/sistemazione.svg#freccia"/></svg></span>
+      <span class="card-s__corpo">
+        <span class="card-s__tipo">${s.tipo === 'casa' ? t('Casa mobile') : t('Tenda lodge')}</span>
+        <h3 class="card-s__nome">${s.breve}</h3>
+        <span class="card-s__dati">
+          <span><svg class="ic"><use href="${radice}assets/icone/sistemazione.svg#persone"/></svg>${tN(s.persone, '1 persona', '{{n}} persone')}</span>
+          <span><svg class="ic"><use href="${radice}assets/icone/sistemazione.svg#superficie"/></svg>${FORMATO.misura(s.mq)} m²</span>
+          <span><svg class="ic"><use href="${radice}assets/icone/sistemazione.svg#camera"/></svg>${tN(s.camere, '1 camera', '{{n}} camere')}</span>
+        </span>
+      </span>
+    </a>`).join('') + `
+    <a class="card-s card-s--fine" href="${pagina('alloggi')}">
+      <span class="se-archi se-archi--ad" aria-hidden="true"></span>
+      <span><strong>${t('Quale fa per te?')}</strong><span class="btn btn--bianco">${t('Usa il filtro')} <svg class="ic"><use href="${radice}assets/icone/sistemazione.svg#freccia"/></svg></span></span>
+    </a>`;
+
+  // Piazzole S M L: stesse card della pagina piazzole, in versione breve
+  const scalaP = { s: 56, m: 76, l: 100 };
+  document.getElementById('taglie-home').innerHTML = PIAZZOLE.map(p => `
+    <a class="taglia appare" href="${pagina('piazzole')}">
+      <span class="taglia__sigla" aria-hidden="true">${p.sigla}</span>
+      <div><h3>${t('Piazzola {{nome}}').replace('{{nome}}', p.nome)}</h3><p>${p.per}</p></div>
+      <div class="taglia__ingombro" aria-hidden="true"><img src="${radice}assets/icone/${p.id === 's' ? 'tenda' : 'camper-roulotte'}.svg" alt="" style="height:${scalaP[p.id]}%"></div>
+      <span class="link-freccia">${t('Misure e zone')} <svg class="ic"><use href="${radice}assets/icone/sistemazione.svg#freccia"/></svg></span>
+    </a>`).join('');
+</script>
+<script src="../js/sito.js"></script>
+</body>
+</html>

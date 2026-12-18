@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.senarrubia.com/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/alloggi</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/alloggi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/accommodation"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/unterkuenfte"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/accommodation"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/accommodation</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/alloggi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/accommodation"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/unterkuenfte"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/accommodation"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/unterkuenfte</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/alloggi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/accommodation"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/unterkuenfte"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/accommodation"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/casa-mobile-mirto</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-mirto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-mirto"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-mirto"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-mirto"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/mobile-home-mirto</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-mirto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-mirto"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-mirto"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-mirto"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/mobilheim-mirto</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-mirto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-mirto"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-mirto"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-mirto"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/casa-mobile-giglio</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-giglio"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-giglio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-giglio"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-giglio"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/mobile-home-giglio</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-giglio"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-giglio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-giglio"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-giglio"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/mobilheim-giglio</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-giglio"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-giglio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-giglio"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-giglio"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/casa-mobile-sunset-comfort</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-sunset-comfort"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-sunset-comfort"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-sunset-comfort"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-sunset-comfort"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/mobile-home-sunset-comfort</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-sunset-comfort"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-sunset-comfort"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-sunset-comfort"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-sunset-comfort"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/mobilheim-sunset-comfort</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-sunset-comfort"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-sunset-comfort"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-sunset-comfort"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-sunset-comfort"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/casa-mobile-sunset-comfort-plus</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-sunset-comfort-plus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-sunset-comfort-plus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-sunset-comfort-plus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-sunset-comfort-plus"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/mobile-home-sunset-comfort-plus</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-sunset-comfort-plus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-sunset-comfort-plus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-sunset-comfort-plus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-sunset-comfort-plus"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/mobilheim-sunset-comfort-plus</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-sunset-comfort-plus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-sunset-comfort-plus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-sunset-comfort-plus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-sunset-comfort-plus"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/casa-mobile-fenicottero</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-fenicottero"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-fenicottero"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-fenicottero"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-fenicottero"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/mobile-home-fenicottero</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-fenicottero"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-fenicottero"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-fenicottero"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-fenicottero"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/mobilheim-fenicottero</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-fenicottero"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-fenicottero"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-fenicottero"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-fenicottero"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/casa-mobile-fenicottero-plus</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-fenicottero-plus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-fenicottero-plus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-fenicottero-plus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-fenicottero-plus"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/mobile-home-fenicottero-plus</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-fenicottero-plus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-fenicottero-plus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-fenicottero-plus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-fenicottero-plus"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/mobilheim-fenicottero-plus</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/casa-mobile-fenicottero-plus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/mobile-home-fenicottero-plus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/mobilheim-fenicottero-plus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/mobile-home-fenicottero-plus"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/tenda-lodge-oasi</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/tenda-lodge-oasi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/lodge-tent-oasi"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/lodge-zelt-oasi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/lodge-tent-oasi"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/lodge-tent-oasi</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/tenda-lodge-oasi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/lodge-tent-oasi"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/lodge-zelt-oasi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/lodge-tent-oasi"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/lodge-zelt-oasi</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/tenda-lodge-oasi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/lodge-tent-oasi"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/lodge-zelt-oasi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/lodge-tent-oasi"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/tenda-lodge-safari</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/tenda-lodge-safari"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/lodge-tent-safari"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/lodge-zelt-safari"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/lodge-tent-safari"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/lodge-tent-safari</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/tenda-lodge-safari"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/lodge-tent-safari"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/lodge-zelt-safari"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/lodge-tent-safari"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/lodge-zelt-safari</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/tenda-lodge-safari"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/lodge-tent-safari"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/lodge-zelt-safari"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/lodge-tent-safari"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/piazzole</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/piazzole"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/pitches"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/stellplaetze"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/pitches"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/pitches</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/piazzole"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/pitches"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/stellplaetze"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/pitches"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/stellplaetze</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/piazzole"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/pitches"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/stellplaetze"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/pitches"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/servizi</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/servizi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/services"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/services</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/servizi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/services"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/services</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/servizi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/services"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/offerte</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/offerte"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/offers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/angebote"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/offers"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/offers</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/offerte"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/offers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/angebote"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/offers"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/angebote</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/offerte"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/offers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/angebote"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/offers"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/pet</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/pet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/pets"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/pets"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/pets"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/pets</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/pet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/pets"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/pets"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/pets"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/pets</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/pet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/pets"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/pets"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/pets"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/info-utili</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/info-utili"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/useful-info"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/nuetzliche-infos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/useful-info"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/useful-info</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/info-utili"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/useful-info"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/nuetzliche-infos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/useful-info"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/nuetzliche-infos</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/info-utili"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/useful-info"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/nuetzliche-infos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/useful-info"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/mappa</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/mappa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/map"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/platzplan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/map"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/map</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/mappa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/map"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/platzplan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/map"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/platzplan</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/mappa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/map"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/platzplan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/map"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/faq</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/faq"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/faq</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/faq"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/faq</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/faq"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/traghetti</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/traghetti"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/ferry"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/faehren"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/ferry"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/ferry</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/traghetti"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/ferry"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/faehren"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/ferry"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/faehren</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/traghetti"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/ferry"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/faehren"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/ferry"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/lavora-con-noi</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/lavora-con-noi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/work-with-us"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/jobs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/work-with-us"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/work-with-us</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/lavora-con-noi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/work-with-us"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/jobs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/work-with-us"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/jobs</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/lavora-con-noi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/work-with-us"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/jobs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/work-with-us"/>
+  </url>
+</urlset>

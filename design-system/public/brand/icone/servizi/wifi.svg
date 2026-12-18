@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Wi-Fi gratuito">
+  <title>Wi-Fi gratuito</title>
+  <path d="M4 18 C15 7 33 7 44 18" fill="none" stroke="#A03D35" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 18 C15 7 33 7 44 18" fill="none" stroke="#DA604D" stroke-width="2.8000000000000003" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10.5 25 C18 18 30 18 37.5 25" fill="none" stroke="#A03D35" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.5 25 C18 18 30 18 37.5 25" fill="none" stroke="#DA604D" stroke-width="2.8000000000000003" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17 32 C21 28.5 27 28.5 31 32" fill="none" stroke="#A03D35" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 32 C21 28.5 27 28.5 31 32" fill="none" stroke="#DA604D" stroke-width="2.8000000000000003" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="39" r="4" fill="#DA604D" stroke="#A03D35" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M9 15 C13 12 17 10.8 20 10.4" fill="none" stroke="#FFFDFE" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

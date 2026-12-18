@@ -1,0 +1,126 @@
+{
+  "sito": "https://www.senarrubia.com",
+  "predefinita": "it",
+  "x-default": "en",
+  "lingue": {
+    "it": { "cartella": "" },
+    "en": { "cartella": "en" },
+    "de": { "cartella": "de" }
+  },
+  "pagine": {
+    "index": {
+      "file": "index.html",
+      "it": "/",
+      "en": "/en",
+      "de": "/de"
+    },
+    "alloggi": {
+      "file": "alloggi.html",
+      "it": "/alloggi",
+      "en": "/en/accommodation",
+      "de": "/de/unterkuenfte"
+    },
+    "casa-mobile-mirto": {
+      "file": "casa-mobile-mirto.html",
+      "it": "/casa-mobile-mirto",
+      "en": "/en/mobile-home-mirto",
+      "de": "/de/mobilheim-mirto"
+    },
+    "casa-mobile-giglio": {
+      "file": "casa-mobile-giglio.html",
+      "it": "/casa-mobile-giglio",
+      "en": "/en/mobile-home-giglio",
+      "de": "/de/mobilheim-giglio"
+    },
+    "casa-mobile-sunset-comfort": {
+      "file": "casa-mobile-sunset-comfort.html",
+      "it": "/casa-mobile-sunset-comfort",
+      "en": "/en/mobile-home-sunset-comfort",
+      "de": "/de/mobilheim-sunset-comfort"
+    },
+    "casa-mobile-sunset-comfort-plus": {
+      "file": "casa-mobile-sunset-comfort-plus.html",
+      "it": "/casa-mobile-sunset-comfort-plus",
+      "en": "/en/mobile-home-sunset-comfort-plus",
+      "de": "/de/mobilheim-sunset-comfort-plus"
+    },
+    "casa-mobile-fenicottero": {
+      "file": "casa-mobile-fenicottero.html",
+      "it": "/casa-mobile-fenicottero",
+      "en": "/en/mobile-home-fenicottero",
+      "de": "/de/mobilheim-fenicottero"
+    },
+    "casa-mobile-fenicottero-plus": {
+      "file": "casa-mobile-fenicottero-plus.html",
+      "it": "/casa-mobile-fenicottero-plus",
+      "en": "/en/mobile-home-fenicottero-plus",
+      "de": "/de/mobilheim-fenicottero-plus"
+    },
+    "tenda-lodge-oasi": {
+      "file": "tenda-lodge-oasi.html",
+      "it": "/tenda-lodge-oasi",
+      "en": "/en/lodge-tent-oasi",
+      "de": "/de/lodge-zelt-oasi"
+    },
+    "tenda-lodge-safari": {
+      "file": "tenda-lodge-safari.html",
+      "it": "/tenda-lodge-safari",
+      "en": "/en/lodge-tent-safari",
+      "de": "/de/lodge-zelt-safari"
+    },
+    "piazzole": {
+      "file": "piazzole.html",
+      "it": "/piazzole",
+      "en": "/en/pitches",
+      "de": "/de/stellplaetze"
+    },
+    "servizi": {
+      "file": "servizi.html",
+      "it": "/servizi",
+      "en": "/en/services",
+      "de": "/de/services"
+    },
+    "offerte": {
+      "file": "offerte.html",
+      "it": "/offerte",
+      "en": "/en/offers",
+      "de": "/de/angebote"
+    },
+    "pet": {
+      "file": "pet.html",
+      "it": "/pet",
+      "en": "/en/pets",
+      "de": "/de/pets"
+    },
+    "info-utili": {
+      "file": "info-utili.html",
+      "it": "/info-utili",
+      "en": "/en/useful-info",
+      "de": "/de/nuetzliche-infos"
+    },
+    "mappa": {
+      "file": "mappa.html",
+      "it": "/mappa",
+      "en": "/en/map",
+      "de": "/de/platzplan"
+    },
+    "faq": {
+      "file": "faq.html",
+      "it": "/faq",
+      "en": "/en/faq",
+      "de": "/de/faq"
+    },
+    "traghetti": {
+      "file": "traghetti.html",
+      "it": "/traghetti",
+      "en": "/en/ferry",
+      "de": "/de/faehren"
+    },
+    "lavora-con-noi": {
+      "file": "lavora-con-noi.html",
+      "it": "/lavora-con-noi",
+      "en": "/en/work-with-us",
+      "de": "/de/jobs"
+    }
+  }
+}
