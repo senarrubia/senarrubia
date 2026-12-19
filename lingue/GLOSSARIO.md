@@ -2,7 +2,7 @@
 
 Le scelte di traduzione del sito, in inglese e in tedesco. Si usa ogni volta che si traduce una frase nuova o se ne corregge una. Quando la proprietà o il personale decidono un termine, si aggiunge qui con la data.
 
-Aggiornato al 18 dicembre 2026.
+Aggiornato al 19 dicembre 2026.
 
 ## Regole generali
 
@@ -30,17 +30,18 @@ Aggiornato al 18 dicembre 2026.
 | Piazzole | Pitches | Stellplätze | |
 | Servizi | Services | Einrichtungen | |
 | Offerte | Offers | Angebote | Tedesco: non «Sonderangebote» (decisione del 18 dic 2026) |
-| Offerte della stagione | This season's offers | Angebote der Saison | Inglese corretto dal personale (18 dic 2026) |
+| Offerte della stagione | Seasonal offers | Saisonangebote | Secondo giro del personale (19 dic 2026). Vale anche per «Le offerte della stagione» |
 | Pet | Pets | Pets | «Pets» anche in tedesco, deciso con la proprietà il 18 dic 2026. Indirizzi /en/pets e /de/pets |
 | Info utili | Useful info | Nützliche Infos | Sempre così, anche dentro una frase (18 dic 2026). Indirizzo: /de/nuetzliche-infos |
 | Mappa | Map | Platzplan | |
+| La mappa del campeggio | Campsite map | Der Platzplan (home) · Plan des Campingplatzes (titolo della pagina Mappa) | Personale, 19 dic 2026 |
 | Domande frequenti | Frequently asked questions | Häufig gestellte Fragen | |
 | Traghetti | Ferries | Fähren | |
 | Lavora con noi | Work with us | Arbeiten bei uns | |
 | Contatti | Contact | Kontakt | |
 | Prenota | Book | Buchen | |
 | Richiedi preventivo | Request a quote | Angebot anfordern | |
-| Verifica le date | Check availability | Die Termine prüfen | Inglese corretto dal personale (18 dic 2026); tedesco da allineare, vedi in fondo |
+| Verifica le date | Check availability | Verfügbarkeit prüfen | Come il pulsante della ricerca (personale, 18 e 19 dic 2026) |
 
 ## Alloggi
 
@@ -50,26 +51,28 @@ Aggiornato al 18 dicembre 2026.
 | tenda lodge / tende lodge | lodge tent / lodge tents | Lodge-Zelt / Lodge-Zelte | |
 | Casa mobile Mirto | Mirto Mobile Home | Mobilheim Mirto | Inglese: prima il nome, poi «Mobile Home» con le maiuscole. Dentro una frase: «the Mirto Mobile Home» (personale, 18 dic 2026) |
 | Tenda lodge Oasi | Oasi Lodge Tent | Lodge-Zelt Oasi | Stessa regola: «the Oasi Lodge Tent» |
-| Dotazioni della casa mobile Mirto | Mirto Mobile Home amenities | Ausstattung des Mobilheims Mirto | Personale, 18 dic 2026 |
+| Dotazioni della casa mobile Mirto | Features of Mirto Mobile Home | Ausstattung des Mobilheims Mirto | Per tutti gli alloggi (personale e Michele, 19 dic 2026). «Dotazioni» da sola: Features |
 | piazzola | pitch | Stellplatz | |
 | WC | toilet | WC | Inglese: mai «WC» (personale, 18 dic 2026). In tedesco «WC» è normale |
 | Com'è fatta | Layout | So ist es aufgeteilt | Inglese corretto dal personale (18 dic 2026) |
-| Casa e fuori | Inside and outside | Haus und draußen | Inglese corretto dal personale (18 dic 2026); tedesco da allineare |
+| Casa e fuori | Inside and outside | Innen- und Außenbereich | Personale, 18 e 19 dic 2026 |
+| Soggiorno e cucina | Living room and kitchen | Wohnbereich mit Kochnische | Personale, 19 dic 2026 |
 | veranda | veranda | Veranda | |
 
 ## Luoghi e natura
 
 | Italiano | Inglese | Tedesco | Note |
 | --- | --- | --- | --- |
-| Al centro della Sardegna | In west-central Sardinia | In der Mitte Sardiniens | Inglese più preciso dell'italiano, accettato da Michele (18 dic 2026); tedesco da allineare |
-| Arborea, sulla costa ovest della Sardegna | Arborea, on the west coast of Sardinia | Arborea, an der Küste im Westen Sardiniens | |
+| Al centro della Sardegna | In the heart of Sardinia | Im Herzen Sardiniens | Personale, scelto da Michele il 19 dic 2026 (prima era «In west-central Sardinia») |
+| Arborea, sulla costa ovest della Sardegna | Arborea, on the west coast of Sardinia | Arborea, an der Westküste Sardiniens | Personale, 19 dic 2026 |
 | pineta | pinewood | Pinienwald | |
 | pineta secolare | centuries-old pinewood | jahrhundertealter Pinienwald | |
 | oasi (naturale) | oasis | Naturoase / Oase | |
 | oasi dei fenicotteri | flamingo oasis | Flamingo-Oase | |
 | stagno | lagoon | Lagune | |
 | spiaggia di sabbia | sandy beach | Sandstrand | |
-| Un giro nella pineta | A stroll through the pinewood | Ein Gang durch den Pinienwald | Inglese corretto dal personale (18 dic 2026) |
+| Un giro nella pineta | A stroll through the pinewood | Ein Spaziergang durch den Pinienwald | Personale, 18 e 19 dic 2026 |
+| Case nella pineta | Homes in the pinewood | Unterkünfte im Pinienwald | Personale, 19 dic 2026 |
 
 ## Servizi e regole
 
@@ -84,6 +87,7 @@ Aggiornato al 18 dicembre 2026.
 | barbecue | barbecue | Grill | |
 | raccolta differenziata | waste sorting | Mülltrennung | |
 | cane / cani | dog / dogs | Hund / Hunde | Quando l'italiano dice «cane» si traduce «cane» |
+| Animali (titolo nelle Info utili) | Pets | Haustiere | Personale, 19 dic 2026 |
 | amico a 4 zampe | four-legged friend | Vierbeiner | |
 | Regole per il pet | Rules for pets | Regeln für Haustiere | Tedesco: «Pets» vale per il menu e il nome della pagina; dentro le frasi resta «Haustiere», salvo diversa decisione della proprietà |
 
@@ -95,15 +99,3 @@ Aggiornato al 18 dicembre 2026.
 | Orari | 19.30 · alle 18 | 19:30 · 18:00 | 19.30 Uhr · 18 Uhr |
 | Prezzi | € 30 | €30 | 30 € |
 | Telefono | +39 0783 … | uguale, con spazi unificatori | uguale, con spazi unificatori |
-
-## Da allineare nel tedesco
-
-Proposte da far confermare al personale nel prossimo giro, perché in inglese la frase è già stata corretta:
-
-| Italiano | Tedesco oggi | Proposta |
-| --- | --- | --- |
-| Al centro della Sardegna | In der Mitte Sardiniens | Im mittleren Westen Sardiniens |
-| Verifica le date | Die Termine prüfen | Verfügbarkeit prüfen |
-| Casa e fuori | Haus und draußen | Drinnen und draußen |
-
-E in inglese: «Dotazioni» e «Tutte le dotazioni» oggi sono «Features» e «All the features», mentre nei titoli delle schede ora c'è «amenities». Da scegliere una parola sola.
