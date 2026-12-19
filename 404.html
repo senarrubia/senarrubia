@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="it" data-radice="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagina non trovata · S'Ena Arrubia Camping Village</title>
+<meta name="robots" content="noindex">
+<script>
+  // Una sola pagina 404 per tutto il sito: la lingua si sceglie dall'indirizzo (/en/… o /de/…).
+  (function () {
+    var m = location.pathname.match(/^\/(en|de)(\/|$)/);
+    var l = m ? m[1] : 'it';
+    document.documentElement.lang = l;
+    document.title = { it: 'Pagina non trovata', en: 'Page not found', de: 'Seite nicht gefunden' }[l] + " · S'Ena Arrubia Camping Village";
+  })();
+</script>
+<link rel="icon" href="/assets/brand/pittogramma-ufficiale.svg">
+<link rel="stylesheet" href="/assets/css/tokens.css">
+<link rel="stylesheet" href="/assets/css/sito.css">
+<link rel="stylesheet" href="/css/v2.css">
+<style>
+  .pagina-404 [data-lingua] { display: none; }
+  html[lang="it"] .pagina-404 [data-lingua="it"],
+  html[lang="en"] .pagina-404 [data-lingua="en"],
+  html[lang="de"] .pagina-404 [data-lingua="de"] { display: block; }
+  .pagina-404 .sezione { min-height: 70vh; display: flex; align-items: center; }
+  .pagina-404 .contenitore { width: 100%; }
+  .pagina-404__azioni { margin: var(--se-space-7, 40px) 0 0; }
+  .pagina-404__link { list-style: none; padding: 0; margin: var(--se-space-8, 56px) 0 0; display: flex; flex-wrap: wrap; gap: 18px 32px; }
+</style>
+</head>
+<body class="pagina-chiara">
+<div data-testata></div>
+
+<main class="pagina-404" style="padding-top:var(--testata-h)">
+  <section class="sezione">
+    <div class="contenitore">
+
+      <div data-lingua="it">
+        <p class="occhiello">404</p>
+        <h1 class="titolo-xl">Ti sei perso <em>nella pineta?</em></h1>
+        <p class="lead">Questa pagina non c’è, o ha cambiato indirizzo: il sito è nuovo. Da qui trovi tutto.</p>
+        <p class="pagina-404__azioni"><a class="btn btn--pieno" href="/">Torna alla home <svg class="ic" aria-hidden="true"><use href="/assets/icone/sistemazione.svg#freccia"/></svg></a></p>
+        <ul class="pagina-404__link">
+          <li><a class="link-freccia" href="/alloggi">Alloggi</a></li>
+          <li><a class="link-freccia" href="/piazzole">Piazzole</a></li>
+          <li><a class="link-freccia" href="/offerte">Offerte</a></li>
+          <li><a class="link-freccia" href="/servizi">Servizi</a></li>
+          <li><a class="link-freccia" href="/info-utili">Info utili</a></li>
+        </ul>
+      </div>
+
+      <div data-lingua="en" lang="en">
+        <p class="occhiello">404</p>
+        <h1 class="titolo-xl">Lost <em>in the pinewood?</em></h1>
+        <p class="lead">This page doesn’t exist, or its address has changed: the website is new. You’ll find everything from here.</p>
+        <p class="pagina-404__azioni"><a class="btn btn--pieno" href="/en">Back to the home page <svg class="ic" aria-hidden="true"><use href="/assets/icone/sistemazione.svg#freccia"/></svg></a></p>
+        <ul class="pagina-404__link">
+          <li><a class="link-freccia" href="/en/accommodation">Accommodation</a></li>
+          <li><a class="link-freccia" href="/en/pitches">Pitches</a></li>
+          <li><a class="link-freccia" href="/en/offers">Offers</a></li>
+          <li><a class="link-freccia" href="/en/services">Services</a></li>
+          <li><a class="link-freccia" href="/en/useful-info">Useful info</a></li>
+        </ul>
+      </div>
+
+      <div data-lingua="de" lang="de">
+        <p class="occhiello">404</p>
+        <h1 class="titolo-xl">Im Pinienwald <em>verlaufen?</em></h1>
+        <p class="lead">Diese Seite gibt es nicht, oder ihre Adresse hat sich geändert: Die Website ist neu. Von hier aus finden Sie alles.</p>
+        <p class="pagina-404__azioni"><a class="btn btn--pieno" href="/de">Zurück zur Startseite <svg class="ic" aria-hidden="true"><use href="/assets/icone/sistemazione.svg#freccia"/></svg></a></p>
+        <ul class="pagina-404__link">
+          <li><a class="link-freccia" href="/de/unterkuenfte">Unterkünfte</a></li>
+          <li><a class="link-freccia" href="/de/stellplaetze">Stellplätze</a></li>
+          <li><a class="link-freccia" href="/de/angebote">Angebote</a></li>
+          <li><a class="link-freccia" href="/de/services">Einrichtungen</a></li>
+          <li><a class="link-freccia" href="/de/nuetzliche-infos">Nützliche Infos</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<div data-piede></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="/js/catalogo.js"></script>
+<script>
+  // Menu e piè di pagina nella lingua dell'indirizzo.
+  if (lingua() !== 'it') document.write('<script src="/js/catalogo-' + lingua() + '.js"><\/script>');
+  // La 404 può aprirsi a qualsiasi profondità: tutti i link sono assoluti, e la home italiana è "/".
+  (function () {
+    var base = pagina;
+    window.pagina = function (id) { var h = base(id); return (h === '../' || h === './') ? '/' : h; };
+  })();
+</script>
+<script src="/js/dati.js"></script>
+<script src="/js/sito.js"></script>
+<script>
+  // Il menu delle lingue porta alla home di ogni lingua.
+  (function () {
+    var menu = document.getElementById('menu-lingua');
+    if (!menu) return;
+    var lang = lingua();
+    menu.innerHTML = [['it', 'Italiano', '/'], ['en', 'English', '/en'], ['de', 'Deutsch', '/de']].map(function (v) {
+      return '<a href="' + v[2] + '" hreflang="' + v[0] + '" lang="' + v[0] + '"' + (v[0] === lang ? ' aria-current="true"' : '') + '>' + v[1] + '</a>';
+    }).join('');
+  })();
+</script>
+</body>
+</html>
