@@ -3,124 +3,157 @@
   "predefinita": "it",
   "x-default": "en",
   "lingue": {
-    "it": { "cartella": "" },
-    "en": { "cartella": "en" },
-    "de": { "cartella": "de" }
+    "it": { "cartella": "", "locale": "it_IT" },
+    "en": { "cartella": "en", "locale": "en_GB" },
+    "de": { "cartella": "de", "locale": "de_DE" }
+  },
+  "campeggio": {
+    "nome": "S'Ena Arrubia Camping Village",
+    "telefono": "+39 0783 809011",
+    "email": "booking@senarrubia.com",
+    "via": "Strada 29 Ovest",
+    "cap": "09092",
+    "comune": "Arborea",
+    "provincia": "OR",
+    "paese": "IT",
+    "mappa": "https://maps.google.com/?q=S'Ena+Arrubia+Camping+Arborea",
+    "social": ["https://www.instagram.com/campingsenarrubia/"],
+    "partita_iva": "01173130954",
+    "animali": true
   },
   "pagine": {
     "index": {
       "file": "index.html",
       "it": "/",
       "en": "/en",
-      "de": "/de"
+      "de": "/de",
+      "condivisione": "camping-village-sena-arrubia-spiaggia-passerella-01"
     },
     "alloggi": {
       "file": "alloggi.html",
       "it": "/alloggi",
       "en": "/en/accommodation",
-      "de": "/de/unterkuenfte"
+      "de": "/de/unterkuenfte",
+      "condivisione": "camping-village-sena-arrubia-campeggio-pineta-casette-04"
     },
     "casa-mobile-mirto": {
       "file": "casa-mobile-mirto.html",
       "it": "/casa-mobile-mirto",
       "en": "/en/mobile-home-mirto",
-      "de": "/de/mobilheim-mirto"
+      "de": "/de/mobilheim-mirto",
+      "condivisione": "camping-village-sena-arrubia-casa-mirto-esterno-01"
     },
     "casa-mobile-giglio": {
       "file": "casa-mobile-giglio.html",
       "it": "/casa-mobile-giglio",
       "en": "/en/mobile-home-giglio",
-      "de": "/de/mobilheim-giglio"
+      "de": "/de/mobilheim-giglio",
+      "condivisione": "camping-village-sena-arrubia-casa-giglio-esterno-01"
     },
     "casa-mobile-sunset-comfort": {
       "file": "casa-mobile-sunset-comfort.html",
       "it": "/casa-mobile-sunset-comfort",
       "en": "/en/mobile-home-sunset-comfort",
-      "de": "/de/mobilheim-sunset-comfort"
+      "de": "/de/mobilheim-sunset-comfort",
+      "condivisione": "camping-village-sena-arrubia-sunset-comfort-esterno-01"
     },
     "casa-mobile-sunset-comfort-plus": {
       "file": "casa-mobile-sunset-comfort-plus.html",
       "it": "/casa-mobile-sunset-comfort-plus",
       "en": "/en/mobile-home-sunset-comfort-plus",
-      "de": "/de/mobilheim-sunset-comfort-plus"
+      "de": "/de/mobilheim-sunset-comfort-plus",
+      "condivisione": "camping-village-sena-arrubia-sunset-comfort-plus-esterno-01"
     },
     "casa-mobile-fenicottero": {
       "file": "casa-mobile-fenicottero.html",
       "it": "/casa-mobile-fenicottero",
       "en": "/en/mobile-home-fenicottero",
-      "de": "/de/mobilheim-fenicottero"
+      "de": "/de/mobilheim-fenicottero",
+      "condivisione": "camping-village-sena-arrubia-casa-fenicottero-esterno-01"
     },
     "casa-mobile-fenicottero-plus": {
       "file": "casa-mobile-fenicottero-plus.html",
       "it": "/casa-mobile-fenicottero-plus",
       "en": "/en/mobile-home-fenicottero-plus",
-      "de": "/de/mobilheim-fenicottero-plus"
+      "de": "/de/mobilheim-fenicottero-plus",
+      "condivisione": "camping-village-sena-arrubia-casa-fenicottero-plus-esterno-02"
     },
     "tenda-lodge-oasi": {
       "file": "tenda-lodge-oasi.html",
       "it": "/tenda-lodge-oasi",
       "en": "/en/lodge-tent-oasi",
-      "de": "/de/lodge-zelt-oasi"
+      "de": "/de/lodge-zelt-oasi",
+      "condivisione": "camping-village-sena-arrubia-tenda-oasi-esterno-01"
     },
     "tenda-lodge-safari": {
       "file": "tenda-lodge-safari.html",
       "it": "/tenda-lodge-safari",
       "en": "/en/lodge-tent-safari",
-      "de": "/de/lodge-zelt-safari"
+      "de": "/de/lodge-zelt-safari",
+      "condivisione": "camping-village-sena-arrubia-tenda-safari-esterno-01"
     },
     "piazzole": {
       "file": "piazzole.html",
       "it": "/piazzole",
       "en": "/en/pitches",
-      "de": "/de/stellplaetze"
+      "de": "/de/stellplaetze",
+      "condivisione": "camping-village-sena-arrubia-piazzole-camper-01"
     },
     "servizi": {
       "file": "servizi.html",
       "it": "/servizi",
       "en": "/en/services",
-      "de": "/de/services"
+      "de": "/de/services",
+      "condivisione": "camping-village-sena-arrubia-piscina-01"
     },
     "offerte": {
       "file": "offerte.html",
       "it": "/offerte",
       "en": "/en/offers",
-      "de": "/de/angebote"
+      "de": "/de/angebote",
+      "condivisione": "camping-village-sena-arrubia-spiaggia-relax-02"
     },
     "pet": {
       "file": "pet.html",
       "it": "/pet",
       "en": "/en/pets",
-      "de": "/de/pets"
+      "de": "/de/pets",
+      "condivisione": "camping-village-sena-arrubia-cani-spiaggia-mare-02"
     },
     "info-utili": {
       "file": "info-utili.html",
       "it": "/info-utili",
       "en": "/en/useful-info",
-      "de": "/de/nuetzliche-infos"
+      "de": "/de/nuetzliche-infos",
+      "condivisione": "camping-village-sena-arrubia-campeggio-segnaletica-01"
     },
     "mappa": {
       "file": "mappa.html",
       "it": "/mappa",
       "en": "/en/map",
-      "de": "/de/platzplan"
+      "de": "/de/platzplan",
+      "condivisione": "camping-village-sena-arrubia-campeggio-drone-oasi-02"
     },
     "faq": {
       "file": "faq.html",
       "it": "/faq",
       "en": "/en/faq",
-      "de": "/de/faq"
+      "de": "/de/faq",
+      "condivisione": "camping-village-sena-arrubia-campeggio-pineta-casette-01"
     },
     "traghetti": {
       "file": "traghetti.html",
       "it": "/traghetti",
       "en": "/en/ferry",
-      "de": "/de/faehren"
+      "de": "/de/faehren",
+      "condivisione": "spiaggia-drone"
     },
     "lavora-con-noi": {
       "file": "lavora-con-noi.html",
       "it": "/lavora-con-noi",
       "en": "/en/work-with-us",
-      "de": "/de/jobs"
+      "de": "/de/jobs",
+      "condivisione": "camping-village-sena-arrubia-ristorante-piatti-02"
     }
   }
 }

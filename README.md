@@ -51,7 +51,8 @@ css/v2.css              componenti aggiuntivi delle pagine (stagione, mappa, com
 assets/font/            Raleway variabile (licenza SIL OFL)
 assets/brand/           logo, pittogramma, sole (SVG ufficiali)
 assets/icone/           icone servizi della mappa A3 + sprite dotazioni `sistemazione.svg`
-assets/foto/            JPG originali; le pagine usano assets/foto/web/
+assets/foto/            JPG originali (non pubblicati); le pagine usano assets/foto/web/
+assets/foto/condivisione/  foto 1200 × 630 per le anteprime dei link (Open Graph)
 assets/video/           video della hero
 img/mappa.jpg           originale della mappa; le pagine usano img/web/
 js/dati.js              TUTTI i contenuti variabili (vedi sotto)
@@ -64,10 +65,14 @@ js/v2.js                blocchi ripetuti (compreso/non compreso, condizioni, doc
 js/mappa.js             coordinate di zone e servizi sulla mappa (in % dell'immagine)
 genera-schede.py        genera le 7 schede alloggio: i testi sono lì dentro
 ottimizza-foto.py       crea le versioni WebP e aggiorna il manifest
+foto-condivisione.py    crea le foto delle anteprime dei link dalla voce "condivisione" di lingue/config.json
 piante.py               piante degli alloggi (SVG), ridisegnate dalle planimetrie della struttura
 genera-faq.py           genera faq.html e il blocco FAQ di piazzole.html: i testi sono lì dentro
 documentazione/         integrazione col motore di prenotazione
 design-system/          design system completo (sorgente), vedi la sezione dedicata
+vercel.json             indirizzi puliti e reindirizzamenti dal sito vecchio
+.vercelignore           file di lavoro che restano su GitHub ma non vengono pubblicati
+robots.txt              accesso libero ai motori di ricerca e indirizzo di sitemap.xml
 ```
 
 Testata e piede non sono nell'HTML: li scrive `js/sito.js` su ogni pagina (array `VOCI` per il menu).
@@ -151,6 +156,8 @@ Quando cambia un testo italiano:
 3. Traduci i testi nuovi in `lingue/en.json` e `lingue/de.json` seguendo `lingue/GLOSSARIO.md`.
 4. `python3 lingue.py costruisci` riscrive le pagine in `en/` e `de/`, i cataloghi letti dagli script e `sitemap.xml`.
 
+`costruisci` scrive anche, nel blocco LINGUE di ogni pagina, i tag delle anteprime dei link (titolo e descrizione della pagina, foto della voce `condivisione` in `lingue/config.json`) e, nella home, i dati strutturati del campeggio (voce `campeggio`). Una pagina nuova ha bisogno della sua voce `condivisione`: il nome di una foto in `assets/foto/`, senza estensione. Poi si lancia `python3 foto-condivisione.py`.
+
 Quando la proprietà o il personale decidono un termine, aggiungilo al glossario con la data.
 
 Per cambiare un indirizzo si modifica il percorso di quella pagina in `lingue/config.json` (le chiavi `it`, `en` e `de`), poi si lancia `python3 lingue.py costruisci`. Lo script aggiorna anche la tabella in `js/catalogo.js`.
@@ -158,10 +165,9 @@ Per cambiare un indirizzo si modifica il percorso di quella pagina in `lingue/co
 ## Prima della pubblicazione
 
 - Togliere `<meta name="robots" content="noindex">` da tutte le pagine (c'è perché l'anteprima è pubblica)
-- Aggiungere `robots.txt` (oggi il file non c'è)
 - Collegare il modulo di «Lavora con noi» a una casella email: oggi controlla i campi e mostra il messaggio di conferma, ma non invia nulla
 - Pagine Privacy e Cookie, in italiano, inglese e tedesco: nel piè di pagina i due link sono ancora vuoti
-- Reindirizzamenti dai vecchi indirizzi del sito (italiano, inglese, tedesco, francese e spagnolo) a quelli nuovi
+- Reindirizzamenti dai vecchi indirizzi: sono in `vercel.json`. Mancano le pagine «Richiedi preventivo» e il PDF del manifesto (R)esisto, in attesa della proprietà
 - Revisione del personale del camping sul file `da-rivedere.csv`
 - Sostituire i segnaposto in attesa della struttura:
   - date di apertura 2027 (ora 14 maggio – 4 ottobre, dalle offerte 2026) e offerte 2027

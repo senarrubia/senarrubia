@@ -17,7 +17,11 @@ LINGUE o data-radice, ripristina le pagine. L’ordine di lavoro è sempre
 generatori, poi costruisci.
 
 costruisci scrive en/ e de/ a partire dalle pagine italiane, aggiunge il blocco
-LINGUE e data-radice anche in italiano, e scrive sitemap.xml.
+LINGUE e data-radice anche in italiano, e scrive sitemap.xml. Il blocco LINGUE
+ha canonical e hreflang, le anteprime dei link (Open Graph: titolo e
+descrizione della pagina tradotta, foto della voce "condivisione" di
+lingue/config.json, fatta da foto-condivisione.py) e, solo nella home, i dati
+strutturati del campeggio presi dalla voce "campeggio" di lingue/config.json.
 Sulle pagine inglesi e tedesche aggiunge lo script della lingua, subito dopo
 js/catalogo.js. Con --prova le traduzioni mancanti nell’HTML restano in
 italiano tra ⟦IT: …⟧. Negli script, se la traduzione manca, t() restituisce
@@ -474,7 +478,56 @@ def url_assoluto(sito, percorso):
     return sito + percorso
 
 
-def blocco_lingue(config, voce, lingua):
+TITOLO_RE = re.compile(r'<title>(.*?)</title>', re.S)
+DESCRIZIONE_RE = re.compile(r'<meta\s+name="description"\s+content="([^"]*)"')
+
+
+def attributo(testo):
+    """Testo semplice dentro un attributo tra virgolette doppie."""
+    return testo.replace('&', '&amp;').replace('"', '&quot;').replace('<', '&lt;').replace('>', '&gt;')
+
+
+def foto_condivisione(config, voce):
+    nome = voce['condivisione']
+    percorso = QUI / 'assets' / 'foto' / 'condivisione' / f'{nome}.jpg'
+    if not percorso.exists():
+        raise SystemExit(f'Manca {percorso.relative_to(QUI)}: lancia python3 foto-condivisione.py')
+    return url_assoluto(config['sito'], f'/assets/foto/condivisione/{nome}.jpg')
+
+
+def dati_campeggio(config, voce, lingua, descrizione, immagine):
+    """Dati strutturati della home (schema.org Campground) per Google."""
+    campeggio = config['campeggio']
+    dati = {
+        '@context': 'https://schema.org',
+        '@type': 'Campground',
+        '@id': url_assoluto(config['sito'], '/') + '#campeggio',
+        'name': campeggio['nome'],
+        'url': url_assoluto(config['sito'], voce[lingua]),
+        'description': descrizione,
+        'image': immagine,
+        'telephone': campeggio['telefono'],
+        'email': campeggio['email'],
+        'address': {
+            '@type': 'PostalAddress',
+            'streetAddress': campeggio['via'],
+            'postalCode': campeggio['cap'],
+            'addressLocality': campeggio['comune'],
+            'addressRegion': campeggio['provincia'],
+            'addressCountry': campeggio['paese'],
+        },
+        'hasMap': campeggio['mappa'],
+        'sameAs': campeggio['social'],
+        'vatID': campeggio['partita_iva'],
+        'petsAllowed': campeggio['animali'],
+    }
+    testo = json.dumps(dati, ensure_ascii=False, indent=2).replace('</', '<\\/')
+    return f'<script type="application/ld+json">\n{testo}\n</script>'
+
+
+def blocco_lingue(config, id_, voce, lingua, testo):
+    """Canonical, hreflang e anteprime dei link (Open Graph) della pagina già
+    tradotta. Nella home anche i dati strutturati del campeggio."""
     sito = config['sito']
     righe = [
         '<!-- LINGUE:INIZIO -->',
@@ -485,6 +538,30 @@ def blocco_lingue(config, voce, lingua):
     righe.append(
         f'<link rel="alternate" hreflang="x-default" href="{url_assoluto(sito, voce[config["x-default"]])}">'
     )
+    titolo = TITOLO_RE.search(testo)
+    descrizione = DESCRIZIONE_RE.search(testo)
+    if not titolo or not descrizione:
+        raise SystemExit(f'{voce["file"]} ({lingua}): manca il title o la meta description')
+    titolo = html_lib.unescape(spazio(titolo.group(1)).strip())
+    descrizione = html_lib.unescape(descrizione.group(1))
+    immagine = foto_condivisione(config, voce)
+    righe += [
+        '<meta property="og:type" content="website">',
+        f'<meta property="og:site_name" content="{attributo(config["campeggio"]["nome"])}">',
+        f'<meta property="og:title" content="{attributo(titolo)}">',
+        f'<meta property="og:description" content="{attributo(descrizione)}">',
+        f'<meta property="og:url" content="{url_assoluto(sito, voce[lingua])}">',
+        f'<meta property="og:image" content="{immagine}">',
+        '<meta property="og:image:width" content="1200">',
+        '<meta property="og:image:height" content="630">',
+        f'<meta property="og:locale" content="{config["lingue"][lingua]["locale"]}">',
+    ]
+    for codice in ('it', 'en', 'de'):
+        if codice != lingua:
+            righe.append(f'<meta property="og:locale:alternate" content="{config["lingue"][codice]["locale"]}">')
+    righe.append('<meta name="twitter:card" content="summary_large_image">')
+    if id_ == 'index':
+        righe.append(dati_campeggio(config, voce, lingua, descrizione, immagine))
     righe.append('<!-- LINGUE:FINE -->')
     return '\n'.join(righe) + '\n'
 
@@ -1148,7 +1225,7 @@ def costruisci(prova):
                 elabora(parser.radice, catalogo, prova, cambi, mancanti, errori, id_, lingua)
                 riscrivi_url(parser.radice, lingua, indice, config, cambi)
             testo = applica_cambi(base, cambi)
-            testo = metti_blocco(testo, blocco_lingue(config, voce, lingua))
+            testo = metti_blocco(testo, blocco_lingue(config, id_, voce, lingua, testo))
             if sottocartella:
                 testo = aggiungi_catalogo(testo, lingua, voce['file'])
             if lingua == 'en':
@@ -1160,12 +1237,13 @@ def costruisci(prova):
                 destinazione.parent.mkdir(parents=True, exist_ok=True)
             destinazione.write_text(testo, encoding='utf-8')
             scritte.append(destinazione.relative_to(QUI).as_posix())
+        # Il blocco LINGUE cambia per lingua e si scrive da qui: si confronta il resto.
         italiano = Albero()
-        italiano.feed((QUI / voce['file']).read_text(encoding='utf-8'))
+        italiano.feed(BLOCCO_RE.sub('', (QUI / voce['file']).read_text(encoding='utf-8')))
         italiano.close()
         for lingua in ('en', 'de'):
             altro = Albero()
-            altro.feed(file_tradotto(voce[lingua]).read_text(encoding='utf-8'))
+            altro.feed(BLOCCO_RE.sub('', file_tradotto(voce[lingua]).read_text(encoding='utf-8')))
             altro.close()
             prima = len(struttura)
             confronta(italiano.radice, altro.radice, f'{id_} {lingua}', struttura)

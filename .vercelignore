@@ -1,0 +1,9 @@
+# File di lavoro: restano su GitHub ma Vercel non li pubblica sul sito.
+/design-system
+/documentazione
+/lingue
+/*.py
+/README.md
+/serve.json
+# Foto originali: il sito usa le versioni in assets/foto/web e assets/foto/condivisione
+/assets/foto/*.jpg
