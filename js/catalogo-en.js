@@ -37,7 +37,6 @@ window.CATALOGO.en = {
   "Biancheria da letto e da bagno": "Bed linen and bathroom linen",
   "Biancheria non inclusa, su richiesta": "Linen not included, on request",
   "Bird watching": "Bird watching",
-  "Booking engine: Mycompany Srl": "Booking engine: Mycompany Srl",
   "Brochure": "Brochure",
   "Cambio alloggio": "Change of accommodation",
   "Camera matrimoniale e cameretta con due letti singoli e un letto a soppalco.": "Double bedroom and a small bedroom with two single beds and a loft bed.",

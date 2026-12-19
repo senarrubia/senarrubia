@@ -37,7 +37,6 @@ window.CATALOGO.de = {
   "Biancheria da letto e da bagno": "Bett- und Badwäsche",
   "Biancheria non inclusa, su richiesta": "Wäsche nicht inbegriffen, auf Anfrage",
   "Bird watching": "Vogelbeobachtung",
-  "Booking engine: Mycompany Srl": "Buchungssystem: Mycompany Srl",
   "Brochure": "Broschüre",
   "Cambio alloggio": "Wechsel der Unterkunft",
   "Camera matrimoniale e cameretta con due letti singoli e un letto a soppalco.": "Doppelzimmer und ein kleines Zimmer mit zwei Einzelbetten und einem Hochbett.",
