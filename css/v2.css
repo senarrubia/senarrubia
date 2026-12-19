@@ -415,6 +415,16 @@ a.taglia .link-freccia { justify-self: start; }
 .lavora-layout__lato { position: sticky; top: calc(var(--testata-h) + 24px); display: grid; gap: 18px; }
 @media (max-width: 960px) { .lavora-layout { grid-template-columns: 1fr; } .lavora-layout__lato { position: static; } .modulo__riga { grid-template-columns: 1fr; } }
 
+/* ------------------------------------------------ RICHIEDI UN PREVENTIVO */
+.contatti-g { display: grid; gap: 10px; margin-top: 6px; }
+.contatti-g__titolo { margin: 0; font-size: var(--se-fs-caption); font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--se-cotto); }
+.contatto { display: flex; gap: 14px; align-items: center; border-radius: 16px; background: var(--sabbia-chiara); padding: 16px 18px; color: var(--se-fg); font-weight: 600; text-decoration: none; transition: background .2s; }
+.contatto:hover { background: var(--se-bg-sky); }
+.contatto .ic { width: 22px; height: 22px; color: var(--se-minio); flex: none; }
+.contatto strong { display: block; font-weight: 900; color: var(--se-fg-title); }
+.modulo__ospiti { display: grid; gap: 10px; }
+.modulo .contatore { border: 1.5px solid var(--se-border-soft); border-radius: 14px; padding: 10px 10px 10px 14px; }
+
 /* ------------------------------------------------ varie */
 .sezione--chiara { background: var(--sabbia-chiara); }
 .centro { text-align: center; margin-inline: auto; }

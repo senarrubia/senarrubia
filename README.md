@@ -39,6 +39,7 @@ Tutte le animazioni rispettano `prefers-reduced-motion`.
 | `faq.html` | Domande frequenti (generata da `genera-faq.py`; testi ancora in approvazione dalla struttura) |
 | `offerte.html` | Offerte con la barra della stagione |
 | `lavora-con-noi.html` | Candidatura spontanea con invio CV |
+| `richiedi-preventivo.html` | Modulo per il preventivo: alloggio o piazzola (con mezzo e lunghezza), date, ospiti con l’età dei bambini, animali, contatti. Dalle schede arriva con l’alloggio già scelto (`?alloggio=mirto`), dalle Piazzole con la piazzola (`?soggiorno=piazzola`) |
 
 La voce di menu Dove siamo porta alla sezione in home.
 
@@ -165,9 +166,9 @@ Per cambiare un indirizzo si modifica il percorso di quella pagina in `lingue/co
 ## Prima della pubblicazione
 
 - Togliere `<meta name="robots" content="noindex">` da tutte le pagine (c'è perché l'anteprima è pubblica)
-- Collegare il modulo di «Lavora con noi» a una casella email: oggi controlla i campi e mostra il messaggio di conferma, ma non invia nulla
+- Collegare i moduli «Richiedi un preventivo» e «Lavora con noi» all’invio verso booking@senarrubia.com, con lo stesso sistema (da decidere): oggi controllano i campi e mostrano il messaggio di conferma, ma non inviano nulla. Nel preventivo i dati da spedire sono già raccolti nell’oggetto `richiesta`
 - Pagine Privacy e Cookie, in italiano, inglese e tedesco: nel piè di pagina i due link sono ancora vuoti
-- Reindirizzamenti dai vecchi indirizzi: sono in `vercel.json`. Mancano le pagine «Richiedi preventivo» e il PDF del manifesto (R)esisto, in attesa della proprietà
+- Reindirizzamenti dai vecchi indirizzi: sono in `vercel.json`. Manca il PDF del manifesto (R)esisto, in attesa della proprietà
 - Revisione del personale del camping sul file `da-rivedere.csv`
 - Sostituire i segnaposto in attesa della struttura:
   - date di apertura 2027 (ora 14 maggio – 4 ottobre, dalle offerte 2026) e offerte 2027

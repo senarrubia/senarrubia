@@ -104,7 +104,6 @@ window.ALLOGGI = [
 window.MOTORE = {
   url: 'https://booking.myguestcare.com/.eshop',
   cliente: 'senaarrubia',
-  preventivo: 'https://www.senarrubia.com/richiesta-disponibilita/',
   link({ arrivo, partenza, adulti = 2, bambini = 0, eta = [], prodotto } = {}) {
     const lingue = { it: 1, en: 2, fr: 3, de: 4, es: 5 };
     const p = new URLSearchParams({

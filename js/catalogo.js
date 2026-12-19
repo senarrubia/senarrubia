@@ -23,6 +23,7 @@ window.PAGINE = {
   'faq': { it: '/faq', en: '/en/faq', de: '/de/faq' },
   'traghetti': { it: '/traghetti', en: '/en/ferry', de: '/de/faehren' },
   'lavora-con-noi': { it: '/lavora-con-noi', en: '/en/work-with-us', de: '/de/jobs' },
+  'richiedi-preventivo': { it: '/richiedi-preventivo', en: '/en/request-a-quote', de: '/de/angebot-anfordern' },
 };
 
 function lingua() {

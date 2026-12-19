@@ -399,4 +399,25 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/jobs"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/work-with-us"/>
   </url>
+  <url>
+    <loc>https://www.senarrubia.com/richiedi-preventivo</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/richiedi-preventivo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/request-a-quote"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/angebot-anfordern"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/request-a-quote"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/en/request-a-quote</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/richiedi-preventivo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/request-a-quote"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/angebot-anfordern"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/request-a-quote"/>
+  </url>
+  <url>
+    <loc>https://www.senarrubia.com/de/angebot-anfordern</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.senarrubia.com/richiedi-preventivo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.senarrubia.com/en/request-a-quote"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.senarrubia.com/de/angebot-anfordern"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.senarrubia.com/en/request-a-quote"/>
+  </url>
 </urlset>

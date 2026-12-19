@@ -75,7 +75,7 @@
             <p>${t('Strada 29 Ovest, 09092 Arborea (OR)')}</p>
           </div>
           <div><h3>${t('Il campeggio')}</h3><ul>${VOCI.slice(0, 5).map(v => `<li><a href="${hrefVoce(v)}">${v[0]}</a></li>`).join('')}</ul></div>
-          <div><h3>${t('Utile')}</h3><ul><li><a href="${pagina('offerte')}">${t('Offerte')}</a></li><li><a href="${pagina('info-utili')}">${t('Regolamenti e info')}</a></li><li><a href="${pagina('faq')}">${t('Domande frequenti')}</a></li><li><a href="${pagina('traghetti')}">${t('Traghetti')}</a></li><li><a href="${radice + "assets/documenti/brochure-senarrubia" + ({ it: "", en: "-en", de: "-de" })[lingua()] + ".pdf"}" target="_blank" rel="noopener">${t('Brochure')}</a></li><li><a href="${MOTORE.preventivo}">${t('Richiedi preventivo')}</a></li><li><a href="${pagina('lavora-con-noi')}">${t('Lavora con noi')}</a></li></ul></div>
+          <div><h3>${t('Utile')}</h3><ul><li><a href="${pagina('offerte')}">${t('Offerte')}</a></li><li><a href="${pagina('info-utili')}">${t('Regolamenti e info')}</a></li><li><a href="${pagina('faq')}">${t('Domande frequenti')}</a></li><li><a href="${pagina('traghetti')}">${t('Traghetti')}</a></li><li><a href="${radice + "assets/documenti/brochure-senarrubia" + ({ it: "", en: "-en", de: "-de" })[lingua()] + ".pdf"}" target="_blank" rel="noopener">${t('Brochure')}</a></li><li><a href="${pagina('richiedi-preventivo')}">${t('Richiedi preventivo')}</a></li><li><a href="${pagina('lavora-con-noi')}">${t('Lavora con noi')}</a></li></ul></div>
           <div><h3>${t('Contatti')}</h3><ul><li><a href="tel:+390783809011">+39 0783 809011</a></li><li><a href="https://wa.me/393456191288">WhatsApp +39 345 6191288</a></li><li><a href="mailto:booking@senarrubia.com">booking@senarrubia.com</a></li><li><a href="https://www.instagram.com/campingsenarrubia/">Instagram</a></li></ul></div>
         </div>
         <div class="piede__fondo">
@@ -213,6 +213,10 @@
       const prodotto = (window.ALLOGGI || []).find(x => x.id === f.dataset.prenota)?.motore;
       window.open(MOTORE.link({ arrivo: $a.value, partenza: $p.value, adulti: st.adulti, bambini: st.bambini, eta, prodotto }), '_blank', 'noopener');
     });
+    // «Richiedi un preventivo» porta con sé l'alloggio del modulo (data-prenota), se c'è.
+    f.querySelectorAll('[data-preventivo]').forEach(a => a.addEventListener('click', () => {
+      if (f.dataset.prenota) a.search = '?alloggio=' + encodeURIComponent(f.dataset.prenota);
+    }));
     f.stato = st; f.disegna = disegna;
     disegna();
   };
