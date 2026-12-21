@@ -339,6 +339,7 @@
     telefono.addEventListener('change', gira);
     let x0 = null;
     const heroBox = fotoHero.closest('.hero');
+    heroBox.addEventListener('pointercancel', () => { x0 = null; });
     heroBox.addEventListener('pointerdown', e => {
       if (e.target.closest('button, a, input, label')) return;
       x0 = e.clientX;
@@ -420,18 +421,20 @@
     gsap.fromTo(img, { yPercent: -6 }, { yPercent: 6, ease: 'none', scrollTrigger: { trigger: img.parentElement, start: 'top bottom', end: 'bottom top', scrub: true } });
   });
 
-  // ALLOGGI IN ORIZZONTALE: la sezione si ferma e le card scorrono di lato
+  // ALLOGGI IN ORIZZONTALE: sui computer con il mouse la sezione si ferma e le card scorrono
+  // di lato mentre si scorre la pagina. Su telefoni e tablet restano scorrevoli con il dito (CSS).
   const orz = document.querySelector('.orizzontale');
   if (orz) {
     const bin = orz.querySelector('.orizzontale__binario');
     const mm = gsap.matchMedia();
-    mm.add('(min-width: 900px)', () => {
+    mm.add({ largo: '(min-width: 900px)', dito: '(pointer: coarse)' }, ({ conditions }) => {
+      if (!conditions.largo || conditions.dito) return;
+      gsap.set(orz.querySelector('.orizzontale__vetrina'), { overflowX: 'hidden', scrollSnapType: 'none' });
       const dist = () => bin.scrollWidth - innerWidth;
       gsap.to(bin, { x: () => -dist(), ease: 'none',
         scrollTrigger: { trigger: orz, start: 'top top', end: () => '+=' + dist(), pin: true, scrub: .8, invalidateOnRefresh: true, anticipatePin: 1 } });
       bin.querySelectorAll('.card-s img').forEach(img => gsap.fromTo(img, { scale: 1.2 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: orz, start: 'top top', end: () => '+=' + dist(), scrub: true } }));
     });
-    mm.add('(max-width: 899px)', () => { const v = orz.querySelector('.orizzontale__vetrina'); v.style.overflowX = 'auto'; v.style.scrollSnapType = 'x mandatory'; bin.querySelectorAll('.card-s').forEach(c => c.style.scrollSnapAlign = 'center'); });
   }
 
   // PANNELLI: spiaggia, pineta, oasi si impilano uno sull'altro

@@ -134,6 +134,9 @@ button { font: inherit; color: inherit; }
 
 /* ------------------------------------------------------------ HERO */
 .hero { position: relative; height: 100svh; min-height: 600px; color: var(--se-bianco); overflow: hidden; background: var(--se-cotto); }
+/* Sul telefono le foto si cambiano con il dito (sito.js): il gesto in orizzontale va alla pagina,
+   quello in verticale e lo zoom restano al browser */
+.hero { touch-action: pan-y pinch-zoom; }
 .hero__media { position: absolute; inset: 0; }
 .hero__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero__velo { position: absolute; inset: 0; background: var(--se-nero); mix-blend-mode: multiply; opacity: .25; pointer-events: none; }
@@ -219,6 +222,11 @@ button { font: inherit; color: inherit; }
 
 /* --------------------------------------------- CARD SISTEMAZIONE (orizz.) */
 .orizzontale { overflow: hidden; }
+/* Le card scorrono di lato con il dito o con la barra: è il comportamento di base, che funziona
+   anche con le animazioni ridotte o se GSAP non si carica. Sui computer con il mouse sito.js
+   blocca la vetrina e fa scorrere le card mentre si scorre la pagina. */
+.orizzontale__vetrina { overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; }
+.orizzontale .card-s { scroll-snap-align: center; }
 .orizzontale__binario { display: flex; gap: clamp(16px, 2vw, 28px); padding-inline: var(--se-gutter); width: max-content; }
 .card-s { position: relative; flex: none; width: clamp(280px, 30vw, 440px); color: var(--se-bianco); text-decoration: none; border-radius: var(--se-radius-lg); overflow: hidden; aspect-ratio: 4 / 5; isolation: isolate; }
 .card-s img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); z-index: -2; }
