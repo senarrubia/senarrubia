@@ -937,7 +937,6 @@
   "Ottobre": "Oktober",
   "Due righe su di te": "Zwei Zeilen über Sie",
   "Esperienze, lingue che parli, se ti serve un alloggio…": "Erfahrungen, Sprachen, die Sie sprechen, ob Sie eine Unterkunft brauchen…",
-  "<strong>Carica il tuo CV</strong><small>PDF o Word, al massimo 5 MB. Trascinalo qui o tocca per sceglierlo.</small>": "<strong>Laden Sie Ihren Lebenslauf hoch</strong><small>PDF oder Word, höchstens 5 MB. Ziehen Sie ihn hierher oder tippen Sie, um ihn zu wählen.</small>",
   "Ho letto l’<a href=\"#\">informativa privacy</a> e acconsento al trattamento dei miei dati per la selezione del personale.": "Ich habe die <a href=\"#\">Datenschutzerklärung</a> gelesen und willige in die Verarbeitung meiner Daten für die Personalauswahl ein.",
   "Invia candidatura": "Bewerbung senden",
   "in italiano": "auf Italienisch",
@@ -1192,7 +1191,7 @@
   "Scrivi nome e cognome.": "Schreiben Sie Vorname und Nachname.",
   "Controlla l’indirizzo email.": "Prüfen Sie die E-Mail-Adresse.",
   "Carica il tuo CV.": "Laden Sie Ihren Lebenslauf hoch.",
-  "Il CV supera i 5 MB.": "Der Lebenslauf ist größer als 5 MB.",
+  "Il CV supera i 4 MB.": "Der Lebenslauf ist größer als 4 MB.",
   "Serve il consenso privacy per inviare la candidatura.": "Um die Bewerbung zu senden, brauchen wir Ihre Einwilligung zum Datenschutz.",
   "Grazie {{nome}}! Abbiamo ricevuto la tua candidatura: ti scriviamo a {{email}} se si apre un posto adatto a te.": "Danke, {{nome}}! Wir haben Ihre Bewerbung erhalten: wir schreiben Ihnen an {{email}}, wenn eine passende Stelle frei wird.",
   "Carica il tuo CV": "Laden Sie Ihren Lebenslauf hoch",
@@ -1227,5 +1226,8 @@
   "Grazie {{nome}}! Abbiamo ricevuto la tua richiesta: ti rispondiamo a {{email}}.": "Danke, {{nome}}! Wir haben Ihre Anfrage erhalten: wir antworten Ihnen an {{email}}.",
   "<strong>Telefono</strong> +39 0783 809011": "<strong>Telefon</strong> +39 0783 809011",
   "<strong>WhatsApp</strong> +39 345 6191288": "<strong>WhatsApp</strong> +39 345 6191288",
-  "<strong>Email</strong> booking@senarrubia.com": "<strong>E-Mail</strong> booking@senarrubia.com"
+  "<strong>Email</strong> booking@senarrubia.com": "<strong>E-Mail</strong> booking@senarrubia.com",
+  "<strong>Carica il tuo CV</strong><small>PDF o Word, al massimo 4 MB. Trascinalo qui o tocca per sceglierlo.</small>": "<strong>Laden Sie Ihren Lebenslauf hoch</strong><small>PDF oder Word, höchstens 4 MB. Ziehen Sie ihn hierher oder tippen Sie, um ihn zu wählen.</small>",
+  "Qualcosa non ha funzionato e la candidatura non è partita. Riprova tra poco, oppure scrivici a candidature@senarrubia.com.": "Etwas hat nicht funktioniert, die Bewerbung wurde nicht gesendet. Versuchen Sie es bitte gleich noch einmal oder schreiben Sie uns an candidature@senarrubia.com.",
+  "Qualcosa non ha funzionato e la richiesta non è partita. Riprova tra poco, oppure scrivici a booking@senarrubia.com.": "Etwas hat nicht funktioniert, die Anfrage wurde nicht gesendet. Versuchen Sie es bitte gleich noch einmal oder schreiben Sie uns an booking@senarrubia.com."
 }

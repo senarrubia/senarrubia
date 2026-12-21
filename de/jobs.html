@@ -72,22 +72,23 @@
         <div class="gruppo-c">
           <span id="t-ruoli">In welcher Rolle sehen Sie sich? Auch mehr als eine</span>
           <div class="filtro__chips" role="group" aria-labelledby="t-ruoli" data-multi="ruoli">
-            <button type="button" class="chip-f" aria-pressed="false">Rezeption</button><button type="button" class="chip-f" aria-pressed="false">Service und Bar</button><button type="button" class="chip-f" aria-pressed="false">Küche und Pizzeria</button><button type="button" class="chip-f" aria-pressed="false">Animation und Miniclub</button><button type="button" class="chip-f" aria-pressed="false">Bademeister</button><button type="button" class="chip-f" aria-pressed="false">Reinigung</button><button type="button" class="chip-f" aria-pressed="false">Instandhaltung und Grünanlagen</button><button type="button" class="chip-f" aria-pressed="false">Sonstiges</button>
+            <button type="button" class="chip-f" data-valore="Reception" aria-pressed="false">Rezeption</button><button type="button" class="chip-f" data-valore="Sala e bar" aria-pressed="false">Service und Bar</button><button type="button" class="chip-f" data-valore="Cucina e pizzeria" aria-pressed="false">Küche und Pizzeria</button><button type="button" class="chip-f" data-valore="Animazione e mini club" aria-pressed="false">Animation und Miniclub</button><button type="button" class="chip-f" data-valore="Bagnino" aria-pressed="false">Bademeister</button><button type="button" class="chip-f" data-valore="Pulizie" aria-pressed="false">Reinigung</button><button type="button" class="chip-f" data-valore="Manutenzione e verde" aria-pressed="false">Instandhaltung und Grünanlagen</button><button type="button" class="chip-f" data-valore="Altro" aria-pressed="false">Sonstiges</button>
           </div>
         </div>
         <div class="gruppo-c">
           <span id="t-mesi">Wann sind Sie verfügbar?</span>
           <div class="filtro__chips" role="group" aria-labelledby="t-mesi" data-multi="mesi">
-            <button type="button" class="chip-f" aria-pressed="false">Mai</button><button type="button" class="chip-f" aria-pressed="false">Juni</button><button type="button" class="chip-f" aria-pressed="false">Juli</button><button type="button" class="chip-f" aria-pressed="false">August</button><button type="button" class="chip-f" aria-pressed="false">September</button><button type="button" class="chip-f" aria-pressed="false">Oktober</button>
+            <button type="button" class="chip-f" data-valore="Maggio" aria-pressed="false">Mai</button><button type="button" class="chip-f" data-valore="Giugno" aria-pressed="false">Juni</button><button type="button" class="chip-f" data-valore="Luglio" aria-pressed="false">Juli</button><button type="button" class="chip-f" data-valore="Agosto" aria-pressed="false">August</button><button type="button" class="chip-f" data-valore="Settembre" aria-pressed="false">September</button><button type="button" class="chip-f" data-valore="Ottobre" aria-pressed="false">Oktober</button>
           </div>
         </div>
         <label class="campo">Zwei Zeilen über Sie<textarea name="messaggio" placeholder="Erfahrungen, Sprachen, die Sie sprechen, ob Sie eine Unterkunft brauchen…"></textarea></label>
         <label class="caricamento" id="cv">
           <input type="file" name="cv" accept=".pdf,.doc,.docx">
           <span class="caricamento__ico"><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></span>
-          <span><strong id="cv-nome">Laden Sie Ihren Lebenslauf hoch</strong><small>PDF oder Word, höchstens 5 MB. Ziehen Sie ihn hierher oder tippen Sie, um ihn zu wählen.</small></span>
+          <span><strong id="cv-nome">Laden Sie Ihren Lebenslauf hoch</strong><small>PDF oder Word, höchstens 4 MB. Ziehen Sie ihn hierher oder tippen Sie, um ihn zu wählen.</small></span>
         </label>
         <label class="spunta-c"><input type="checkbox" name="privacy" required><span>Ich habe die <a href="#">Datenschutzerklärung</a> gelesen und willige in die Verarbeitung meiner Daten für die Personalauswahl ein.</span></label>
+        <input class="trappola" name="sito_web" tabindex="-1" autocomplete="off" aria-hidden="true">
         <p class="prenota__errore" id="errore" role="alert" style="margin:0"></p>
         <button class="btn btn--pieno" type="submit" style="justify-self:start">Bewerbung senden<svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></button>
         <div class="modulo__esito" id="esito" hidden></div>
@@ -108,6 +109,7 @@
 <script src="../js/foto-web.js"></script>
 <script src="../js/foto-tag.js"></script>
 <script src="../js/sito.js"></script>
+<script src="../js/invio.js"></script>
 <script>
 (function () {
   const f = document.getElementById('modulo');
@@ -121,16 +123,27 @@
   ['dragenter', 'dragover'].forEach(t => cv.addEventListener(t, e => { e.preventDefault(); cv.classList.add('is-sopra'); }));
   ['dragleave', 'drop'].forEach(t => cv.addEventListener(t, e => { e.preventDefault(); cv.classList.remove('is-sopra'); }));
   cv.addEventListener('drop', e => { if (e.dataTransfer.files.length) { file.files = e.dataTransfer.files; mostra(); } });
-  f.addEventListener('submit', e => {
+  f.addEventListener('submit', async e => {
     e.preventDefault();
     const err = document.getElementById('errore'); err.textContent = '';
     if (!f.nome.value.trim() || !f.cognome.value.trim()) return err.textContent = t('Scrivi nome e cognome.');
     if (!f.email.validity.valid || !f.email.value) return err.textContent = t('Controlla l’indirizzo email.');
     if (!file.files[0]) return err.textContent = t('Carica il tuo CV.');
-    if (file.files[0].size > 5 * 1048576) return err.textContent = t('Il CV supera i 5 MB.');
+    if (file.files[0].size > 4 * 1048576) return err.textContent = t('Il CV supera i 4 MB.');
     if (!f.privacy.checked) return err.textContent = t('Serve il consenso privacy per inviare la candidatura.');
+    // Tutto quello che arriva a candidature@ (vedi api/modulo.mjs)
+    const scelti = g => [...f.querySelectorAll(`[data-multi="${g}"] [aria-pressed="true"]`)].map(b => b.dataset.valore).join(', ');
+    const dati = new FormData();
+    const campi = {
+      modulo: 'lavoro', nome: f.nome.value.trim(), cognome: f.cognome.value.trim(), email: f.email.value.trim(),
+      telefono: f.telefono.value.trim(), ruoli: scelti('ruoli'), mesi: scelti('mesi'), messaggio: f.messaggio.value.trim(), privacy: 'si',
+    };
+    Object.entries(campi).forEach(([k, v]) => dati.append(k, v));
+    dati.append('cv', file.files[0]);
+    if (!await inviaModulo(f, dati)) return err.textContent = t('Qualcosa non ha funzionato e la candidatura non è partita. Riprova tra poco, oppure scrivici a candidature@senarrubia.com.');
+    chiudiModulo(f);
     const es = document.getElementById('esito'); es.hidden = false;
-    es.textContent = t('Grazie {{nome}}! Abbiamo ricevuto la tua candidatura: ti scriviamo a {{email}} se si apre un posto adatto a te.').replace('{{nome}}', f.nome.value.trim()).replace('{{email}}', f.email.value);
+    es.textContent = t('Grazie {{nome}}! Abbiamo ricevuto la tua candidatura: ti scriviamo a {{email}} se si apre un posto adatto a te.').replace('{{nome}}', campi.nome).replace('{{email}}', campi.email);
   });
 })();
 </script>

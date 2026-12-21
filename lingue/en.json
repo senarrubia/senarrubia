@@ -937,7 +937,6 @@
   "Ottobre": "October",
   "Due righe su di te": "A couple of lines about you",
   "Esperienze, lingue che parli, se ti serve un alloggio…": "Experience, languages you speak, whether you need accommodation…",
-  "<strong>Carica il tuo CV</strong><small>PDF o Word, al massimo 5 MB. Trascinalo qui o tocca per sceglierlo.</small>": "<strong>Upload your CV</strong><small>PDF or Word, 5 MB at most. Drag it here or tap to choose it.</small>",
   "Ho letto l’<a href=\"#\">informativa privacy</a> e acconsento al trattamento dei miei dati per la selezione del personale.": "I have read the <a href=\"#\">privacy notice</a> and I consent to the processing of my data for staff selection.",
   "Invia candidatura": "Send application",
   "in italiano": "in Italian",
@@ -1192,7 +1191,7 @@
   "Scrivi nome e cognome.": "Enter your first name and surname.",
   "Controlla l’indirizzo email.": "Check the email address.",
   "Carica il tuo CV.": "Upload your CV.",
-  "Il CV supera i 5 MB.": "The CV is over 5 MB.",
+  "Il CV supera i 4 MB.": "The CV is over 4 MB.",
   "Serve il consenso privacy per inviare la candidatura.": "Privacy consent is required to send the application.",
   "Grazie {{nome}}! Abbiamo ricevuto la tua candidatura: ti scriviamo a {{email}} se si apre un posto adatto a te.": "Thank you, {{nome}}! We have received your application: we will write to you at {{email}} if a role that suits you opens up.",
   "Carica il tuo CV": "Upload your CV",
@@ -1227,5 +1226,8 @@
   "Grazie {{nome}}! Abbiamo ricevuto la tua richiesta: ti rispondiamo a {{email}}.": "Thank you, {{nome}}! We have received your request: we will reply to you at {{email}}.",
   "<strong>Telefono</strong> +39 0783 809011": "<strong>Phone</strong> +39 0783 809011",
   "<strong>WhatsApp</strong> +39 345 6191288": "<strong>WhatsApp</strong> +39 345 6191288",
-  "<strong>Email</strong> booking@senarrubia.com": "<strong>Email</strong> booking@senarrubia.com"
+  "<strong>Email</strong> booking@senarrubia.com": "<strong>Email</strong> booking@senarrubia.com",
+  "<strong>Carica il tuo CV</strong><small>PDF o Word, al massimo 4 MB. Trascinalo qui o tocca per sceglierlo.</small>": "<strong>Upload your CV</strong><small>PDF or Word, 4 MB at most. Drag it here or tap to choose it.</small>",
+  "Qualcosa non ha funzionato e la candidatura non è partita. Riprova tra poco, oppure scrivici a candidature@senarrubia.com.": "Something went wrong and the application was not sent. Please try again shortly, or write to us at candidature@senarrubia.com.",
+  "Qualcosa non ha funzionato e la richiesta non è partita. Riprova tra poco, oppure scrivici a booking@senarrubia.com.": "Something went wrong and the request was not sent. Please try again shortly, or write to us at booking@senarrubia.com."
 }

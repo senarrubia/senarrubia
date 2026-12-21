@@ -72,6 +72,8 @@ genera-faq.py           genera faq.html e il blocco FAQ di piazzole.html: i test
 documentazione/         integrazione col motore di prenotazione
 design-system/          design system completo (sorgente), vedi la sezione dedicata
 vercel.json             indirizzi puliti e reindirizzamenti dal sito vecchio
+api/modulo.mjs          funzione di Vercel che spedisce i moduli via email (vedi «Moduli e invio email»)
+js/invio.js             invio dei moduli dal browser alla funzione
 .vercelignore           file di lavoro che restano su GitHub ma non vengono pubblicati
 robots.txt              accesso libero ai motori di ricerca e indirizzo di sitemap.xml
 ```
@@ -163,10 +165,23 @@ Quando la proprietà o il personale decidono un termine, aggiungilo al glossario
 
 Per cambiare un indirizzo si modifica il percorso di quella pagina in `lingue/config.json` (le chiavi `it`, `en` e `de`), poi si lancia `python3 lingue.py costruisci`. Lo script aggiorna anche la tabella in `js/catalogo.js`.
 
+## Moduli e invio email
+
+«Richiedi un preventivo» e «Lavora con noi» mandano i dati a `api/modulo.mjs`, una funzione di Vercel che li spedisce via email con la casella `sito@senarrubia.com` (server `mail.senarrubia.com`, porta 465, sull’hosting ITroom):
+
+- i preventivi arrivano a booking@senarrubia.com, le candidature con il CV allegato a candidature@senarrubia.com;
+- il mittente è «Sito S'Ena Arrubia», e «Rispondi» scrive direttamente alla persona che ha compilato il modulo;
+- il CV può pesare al massimo 4 MB, perché Vercel accetta richieste fino a 4,5 MB;
+- contro lo spam: la funzione accetta solo richieste dal sito (dominio e anteprime su Vercel), ignora i moduli con il campo nascosto `sito_web` compilato e quelli inviati meno di 3 secondi dopo l’apertura della pagina.
+
+La password della casella **non è nel codice**: va inserita su Vercel, in Settings → Environment Variables, con il nome `SMTP_PASSWORD`. Se manca, i moduli mostrano il messaggio di errore e nei log di Vercel compare «Manca la variabile SMTP_PASSWORD». `package.json` serve solo a installare `nodemailer` per questa funzione: le pagine restano statiche.
+
+Sull’anteprima di GitHub Pages i moduli non possono partire (lì non ci sono funzioni) e mostrano il messaggio di errore.
+
 ## Prima della pubblicazione
 
 - Togliere `<meta name="robots" content="noindex">` da tutte le pagine (c'è perché l'anteprima è pubblica)
-- Collegare i moduli «Richiedi un preventivo» e «Lavora con noi» all’invio verso booking@senarrubia.com, con lo stesso sistema (da decidere): oggi controllano i campi e mostrano il messaggio di conferma, ma non inviano nulla. Nel preventivo i dati da spedire sono già raccolti nell’oggetto `richiesta`
+- Moduli: controllare che su Vercel ci sia la variabile `SMTP_PASSWORD` anche in Production (vedi «Moduli e invio email») e fare una prova di invio da tutti e due i moduli
 - Pagine Privacy e Cookie, in italiano, inglese e tedesco: nel piè di pagina i due link sono ancora vuoti
 - Reindirizzamenti dai vecchi indirizzi: sono in `vercel.json`. Manca il PDF del manifesto (R)esisto, in attesa della proprietà
 - Revisione del personale del camping sul file `da-rivedere.csv`

@@ -424,6 +424,8 @@ a.taglia .link-freccia { justify-self: start; }
 .contatto strong { display: block; font-weight: 900; color: var(--se-fg-title); }
 .modulo__ospiti { display: grid; gap: 10px; }
 .modulo .contatore { border: 1.5px solid var(--se-border-soft); border-radius: 14px; padding: 10px 10px 10px 14px; }
+/* Campo nascosto contro i programmi che riempiono i moduli (vedi api/modulo.mjs) */
+.trappola { position: absolute; left: -10000px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
 
 /* ------------------------------------------------ varie */
 .sezione--chiara { background: var(--sabbia-chiara); }

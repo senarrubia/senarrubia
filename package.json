@@ -1,0 +1,8 @@
+{
+  "name": "senarrubia",
+  "private": true,
+  "description": "Sito del Camping S'Ena Arrubia. Le pagine sono statiche: package.json serve solo alla funzione api/modulo.mjs, che spedisce i moduli via email.",
+  "dependencies": {
+    "nodemailer": "^7.0.0"
+  }
+}

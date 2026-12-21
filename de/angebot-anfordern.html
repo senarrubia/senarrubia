@@ -25,8 +25,6 @@
 <meta name="twitter:card" content="summary_large_image">
 <!-- LINGUE:FINE -->
 <meta name="robots" content="noindex">
-<!-- Il modulo controlla i campi e mostra la conferma, ma non invia ancora nulla:
-     va collegato all'invio email insieme a quello di «Lavora con noi» (vedi README). -->
 <link rel="icon" href="../assets/brand/pittogramma-ufficiale.svg">
 <link rel="stylesheet" href="../assets/css/tokens.css">
 <link rel="stylesheet" href="../assets/css/sito.css">
@@ -101,6 +99,7 @@
         </div>
         <label class="campo">Möchten Sie noch etwas hinzufügen?<textarea name="messaggio" placeholder="Fragen, besondere Wünsche, Ankunftszeit…"></textarea></label>
         <label class="spunta-c"><input type="checkbox" name="privacy" required><span>Ich habe die <a href="#">Datenschutzerklärung</a> gelesen und willige in die Verarbeitung meiner Daten zur Beantwortung meiner Anfrage ein.</span></label>
+        <input class="trappola" name="sito_web" tabindex="-1" autocomplete="off" aria-hidden="true">
         <p class="prenota__errore" id="errore" role="alert" style="margin:0"></p>
         <button class="btn btn--pieno" type="submit" style="justify-self:start">Anfrage senden<svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></button>
         <div class="modulo__esito" id="esito" hidden></div>
@@ -121,6 +120,7 @@
 <script src="../js/foto-web.js"></script>
 <script src="../js/foto-tag.js"></script>
 <script src="../js/sito.js"></script>
+<script src="../js/invio.js"></script>
 <script>
 (function () {
   const f = document.getElementById('modulo');
@@ -179,7 +179,7 @@
   });
   disegna();
 
-  f.addEventListener('submit', e => {
+  f.addEventListener('submit', async e => {
     e.preventDefault();
     err.textContent = '';
     if (!scelta.cerco) return err.textContent = t('Dicci se cerchi un alloggio o una piazzola.');
@@ -190,21 +190,24 @@
     if (!f.nome.value.trim() || !f.cognome.value.trim()) return err.textContent = t('Scrivi nome e cognome.');
     if (!f.email.validity.valid || !f.email.value) return err.textContent = t('Controlla l’indirizzo email.');
     if (!f.privacy.checked) return err.textContent = t('Serve il consenso privacy per inviare la richiesta.');
-    // Tutto quello che il campeggio deve ricevere. L'invio è da collegare (vedi README).
-    const richiesta = {
-      lingua: lingua(), cerco: scelta.cerco,
+    // Tutto quello che arriva a booking@ (vedi api/modulo.mjs)
+    const dati = new FormData();
+    const campi = {
+      modulo: 'preventivo', cerco: scelta.cerco,
       alloggio: scelta.cerco === 'alloggio' ? f.alloggio.value : '',
       mezzo: scelta.cerco === 'piazzola' ? scelta.mezzo : '',
       lunghezza: scelta.cerco === 'piazzola' ? f.lunghezza.value : '',
       arrivo: f.arrivo.value, partenza: f.partenza.value,
-      adulti: ospiti.adulti, bambini: ospiti.bambini, eta,
-      animali: f.animali.checked,
+      adulti: ospiti.adulti, eta: eta.join(','),
+      animali: f.animali.checked ? 'si' : 'no',
       nome: f.nome.value.trim(), cognome: f.cognome.value.trim(), email: f.email.value.trim(), telefono: f.telefono.value.trim(),
-      messaggio: f.messaggio.value.trim(),
+      messaggio: f.messaggio.value.trim(), privacy: 'si',
     };
-    f.richiesta = richiesta;
+    Object.entries(campi).forEach(([k, v]) => dati.append(k, String(v)));
+    if (!await inviaModulo(f, dati)) return err.textContent = t('Qualcosa non ha funzionato e la richiesta non è partita. Riprova tra poco, oppure scrivici a booking@senarrubia.com.');
+    chiudiModulo(f);
     esito.hidden = false;
-    esito.textContent = t('Grazie {{nome}}! Abbiamo ricevuto la tua richiesta: ti rispondiamo a {{email}}.').replace('{{nome}}', richiesta.nome).replace('{{email}}', richiesta.email);
+    esito.textContent = t('Grazie {{nome}}! Abbiamo ricevuto la tua richiesta: ti rispondiamo a {{email}}.').replace('{{nome}}', campi.nome).replace('{{email}}', campi.email);
   });
 })();
 </script>
