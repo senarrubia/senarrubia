@@ -80,7 +80,7 @@
         </div>
         <div class="piede__fondo">
           <span>© S'Ena Arrubia Camping · P.IVA 01173130954</span>
-          <span><a href="#">${t('Privacy')}</a> · <a href="#">${t('Cookie')}</a> · Credits: <a href="https://digitaldrop.eu" target="_blank" rel="noopener">Drop</a></span>
+          <span><a href="#">${t('Privacy')}</a> · <a href="#">${t('Cookie')}</a> · Credits: <a href="https://digitaldrop.eu" target="_blank" rel="noopener">Drop srl</a></span>
         </div>
       </div>
     </footer>`;
