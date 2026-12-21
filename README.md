@@ -182,7 +182,7 @@ Sull’anteprima di GitHub Pages i moduli non possono partire (lì non ci sono f
 
 - Togliere `<meta name="robots" content="noindex">` da tutte le pagine (c'è perché l'anteprima è pubblica)
 - Moduli: controllare che su Vercel ci sia la variabile `SMTP_PASSWORD` anche in Production (vedi «Moduli e invio email») e fare una prova di invio da tutti e due i moduli
-- Pagine Privacy e Cookie, in italiano, inglese e tedesco: nel piè di pagina i due link sono ancora vuoti
+- Privacy e cookie: il piè di pagina e i consensi dei moduli puntano alle informative iubenda del sito precedente, una per lingua (`window.INFORMATIVA` in `js/dati.js`). I testi descrivono ancora il sito vecchio: vanno aggiornati dal pannello di iubenda (moduli con invio via email, CV, hosting su Vercel, Tag Manager). Manca il banner dei cookie
 - Reindirizzamenti dai vecchi indirizzi: sono in `vercel.json`. Manca il PDF del manifesto (R)esisto, in attesa della proprietà
 - Revisione del personale del camping sul file `da-rivedere.csv`
 - Sostituire i segnaposto in attesa della struttura:

@@ -59,6 +59,13 @@
     </div>`;
   }
 
+  const informativa = window.INFORMATIVA[lingua()] || window.INFORMATIVA.it;
+  document.querySelectorAll('a[data-informativa]').forEach(a => {
+    a.href = informativa;
+    a.target = '_blank';
+    a.rel = 'noopener';
+  });
+
   const piede = document.querySelector('[data-piede]');
   if (piede) {
     piede.outerHTML = `
@@ -80,7 +87,7 @@
         </div>
         <div class="piede__fondo">
           <span>© S'Ena Arrubia Camping · P.IVA 01173130954</span>
-          <span><a href="#">${t('Privacy')}</a> · <a href="#">${t('Cookie')}</a> · Credits: <a href="https://digitaldrop.eu" target="_blank" rel="noopener">Drop srl</a></span>
+          <span><a href="${informativa}" target="_blank" rel="noopener">${t('Privacy')}</a> · <a href="${informativa}/cookie-policy" target="_blank" rel="noopener">${t('Cookie')}</a> · Credits: <a href="https://digitaldrop.eu" target="_blank" rel="noopener">Drop srl</a></span>
         </div>
       </div>
     </footer>`;
