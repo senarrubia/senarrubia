@@ -101,7 +101,12 @@
   /* ------------------------------------------------------- scorrimento */
   let lenis = null;
   if (!FERMO && window.Lenis) {
-    lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+    lenis = new Lenis({
+      duration: 1.15,
+      smoothWheel: true,
+      // Banner e pannello dei cookie di iubenda scorrono da soli: Lenis non deve intercettarne la rotellina
+      prevent: n => n.id === 'iubenda-cs-banner' || n.id === 'iubenda-iframe',
+    });
     window.lenis = lenis;
     if (window.gsap && window.ScrollTrigger) {
       lenis.on('scroll', ScrollTrigger.update);
