@@ -272,7 +272,7 @@ button { font: inherit; color: inherit; }
 .servizi-l li { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--se-border-soft); font-weight: 700; color: var(--se-fg-title); }
 .servizi-l img { width: 40px; height: 40px; object-fit: contain; flex: none; }
 .servizi-l small { display: block; font-weight: 500; color: var(--se-fg-muted); font-size: var(--se-fs-caption); }
-@media (max-width: 900px) { .servizi-g { grid-template-columns: 1fr; } .servizi-g__foto { aspect-ratio: 4 / 3; margin-right: 10%; } }
+@media (max-width: 900px) { .servizi-g { grid-template-columns: 1fr; } .servizi-g__foto { aspect-ratio: 4 / 3; margin-right: 10%; } .servizi-g__foto-2 { right: 0; } }
 @media (max-width: 520px) { .servizi-l { grid-template-columns: 1fr; } }
 
 /* ------------------------------------------------------------ PET */
