@@ -2,10 +2,10 @@
    api/modulo.mjs, che li spedisce via email. Restituisce true se è partito tutto. */
 window.inviaModulo = async function (form, dati) {
   const bottone = form.querySelector('button[type="submit"]');
-  const trappola = form.querySelector('[name="sito_web"]');
+  const trappola = form.querySelector('[name="lascia_vuoto"]');
   dati.append('lingua', lingua());
   dati.append('tempo', String(Math.round(performance.now())));
-  dati.append('sito_web', trappola ? trappola.value : '');
+  dati.append('lascia_vuoto', trappola ? trappola.value : '');
   bottone.disabled = true;
   form.setAttribute('aria-busy', 'true');
   try {

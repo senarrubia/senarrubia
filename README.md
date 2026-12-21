@@ -172,7 +172,7 @@ Per cambiare un indirizzo si modifica il percorso di quella pagina in `lingue/co
 - i preventivi arrivano a booking@senarrubia.com, le candidature con il CV allegato a candidature@senarrubia.com;
 - il mittente è «Sito S'Ena Arrubia», e «Rispondi» scrive direttamente alla persona che ha compilato il modulo;
 - il CV può pesare al massimo 4 MB, perché Vercel accetta richieste fino a 4,5 MB;
-- contro lo spam: la funzione accetta solo richieste dal sito (dominio e anteprime su Vercel), ignora i moduli con il campo nascosto `sito_web` compilato e quelli inviati meno di 3 secondi dopo l’apertura della pagina.
+- contro lo spam: la funzione accetta solo richieste dal sito (dominio e anteprime su Vercel), ignora i moduli con il campo nascosto `lascia_vuoto` compilato e quelli inviati meno di 3 secondi dopo l’apertura della pagina. Ogni invio, e ogni modulo ignorato, è scritto nei log della funzione su Vercel.
 
 La password della casella **non è nel codice**: va inserita su Vercel, in Settings → Environment Variables, con il nome `SMTP_PASSWORD`. Se manca, i moduli mostrano il messaggio di errore e nei log di Vercel compare «Manca la variabile SMTP_PASSWORD». `package.json` serve solo a installare `nodemailer` per questa funzione: le pagine restano statiche.
 

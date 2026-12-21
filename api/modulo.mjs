@@ -144,13 +144,23 @@ export default {
       return risposta(400, { ok: false });
     }
 
-    // Trappole per i programmi che riempiono i moduli: fingiamo che sia andata bene.
-    if (testo(dati, 'sito_web') || Number(testo(dati, 'tempo')) < TEMPO_MINIMO) return risposta(200, { ok: true });
+    // Trappole per i programmi che riempiono i moduli: fingiamo che sia andata bene,
+    // ma lo scriviamo nei log di Vercel. Il campo nascosto ha un nome che il
+    // riempimento automatico dei browser non dovrebbe riconoscere.
+    if (testo(dati, 'lascia_vuoto')) {
+      console.warn('Modulo ignorato: campo nascosto compilato.');
+      return risposta(200, { ok: true });
+    }
+    if (Number(testo(dati, 'tempo')) < TEMPO_MINIMO) {
+      console.warn(`Modulo ignorato: inviato dopo ${Number(testo(dati, 'tempo')) || 0} ms dall'apertura della pagina.`);
+      return risposta(200, { ok: true });
+    }
 
     const tipo = testo(dati, 'modulo');
     const nome = riga(testo(dati, 'nome', 100)), cognome = riga(testo(dati, 'cognome', 100));
     const email = riga(testo(dati, 'email', 200)), telefono = riga(testo(dati, 'telefono', 50));
     if (!DESTINATARI[tipo] || !nome || !cognome || !emailValida(email) || dati.get('privacy') !== 'si') {
+      console.warn('Modulo rifiutato: campi obbligatori mancanti o non validi.');
       return risposta(400, { ok: false });
     }
     const messaggio = testo(dati, 'messaggio', 5000);
@@ -168,7 +178,10 @@ export default {
     };
 
     const mail = tipo === 'preventivo' ? preventivo(dati, persona) : await candidatura(dati, persona);
-    if (!mail) return risposta(400, { ok: false });
+    if (!mail) {
+      console.warn(`Modulo rifiutato: dati del ${tipo} non validi.`);
+      return risposta(400, { ok: false });
+    }
     mail.righe.push('', `Per rispondere basta «Rispondi»: la risposta va direttamente a ${email}.`);
 
     try {
@@ -181,7 +194,7 @@ export default {
         greetingTimeout: 10000,
         socketTimeout: 20000,
       });
-      await posta.sendMail({
+      const inviata = await posta.sendMail({
         from: { name: "Sito S'Ena Arrubia", address: POSTA.utente },
         to: DESTINATARI[tipo],
         replyTo: { name: persona.nome, address: email },
@@ -189,6 +202,7 @@ export default {
         text: mail.righe.join('\n'),
         attachments: mail.allegati,
       });
+      console.log(`Modulo ${tipo} spedito a ${DESTINATARI[tipo]}: ${inviata.response}`);
       return risposta(200, { ok: true });
     } catch (errore) {
       console.error('Invio non riuscito:', errore && errore.message);
