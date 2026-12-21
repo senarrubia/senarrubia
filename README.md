@@ -181,7 +181,6 @@ Sull’anteprima di GitHub Pages i moduli non possono partire (lì non ci sono f
 
 ## Prima della pubblicazione
 
-- Togliere `<meta name="robots" content="noindex">` da tutte le pagine (c'è perché l'anteprima è pubblica)
 - Moduli: controllare che su Vercel ci sia la variabile `SMTP_PASSWORD` anche in Production (vedi «Moduli e invio email») e fare una prova di invio da tutti e due i moduli
 - Privacy e cookie: banner, privacy e cookie policy sono quelli iubenda del sito precedente, una policy per lingua (`js/consenso.js`); nel piè di pagina c'è il link per riaprire le scelte sui cookie. I testi descrivono ancora il sito vecchio: vanno aggiornati dal pannello di iubenda (moduli con invio via email, CV, hosting su Vercel, Tag Manager). Quando arriva Tag Manager, `js/consenso.js` resta il primo script dell'head
 - Reindirizzamenti dai vecchi indirizzi: sono in `vercel.json`. Manca il PDF del manifesto (R)esisto, in attesa della proprietà

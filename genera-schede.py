@@ -404,7 +404,6 @@ def scheda(a):
 <script src="js/consenso.js"></script>
 <title>{nome_pieno} · S'Ena Arrubia Camping Village</title>
 <meta name="description" content="{a['desc']}">
-<meta name="robots" content="noindex">
 <!-- BOZZA V2: generata da genera-schede.py, non modificare a mano -->
 <link rel="icon" href="assets/brand/pittogramma-ufficiale.svg">
 <link rel="stylesheet" href="assets/css/tokens.css">
