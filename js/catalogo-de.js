@@ -151,6 +151,7 @@ window.CATALOGO.de = {
   "Il CV supera i 4 MB.": "Der Lebenslauf ist größer als 4 MB.",
   "Il campeggio": "Der Campingplatz",
   "Il saldo si paga all’arrivo, al check-in.": "Der Restbetrag wird bei der Anreise bezahlt, beim Check-in.",
+  "Impostazioni cookie": "Cookie-Einstellungen",
   "In breve: {{nome}}": "Kurz: {{nome}}",
   "In legno, coperta": "Aus Holz, überdacht",
   "In legno, parzialmente coperta": "Aus Holz, teilweise überdacht",

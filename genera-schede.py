@@ -401,6 +401,7 @@ def scheda(a):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/consenso.js"></script>
 <title>{nome_pieno} · S'Ena Arrubia Camping Village</title>
 <meta name="description" content="{a['desc']}">
 <meta name="robots" content="noindex">

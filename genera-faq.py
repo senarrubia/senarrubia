@@ -96,6 +96,7 @@ pagina = '''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/consenso.js"></script>
 <title>Domande frequenti · S'Ena Arrubia Camping Village</title>
 <meta name="description" content="Le domande frequenti sul campeggio S’Ena Arrubia: prenotazione e prezzi, arrivo e partenza, alloggi, piazzole, servizi, vacanza con il cane, mare e dintorni.">
 <meta name="robots" content="noindex">

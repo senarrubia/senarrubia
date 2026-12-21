@@ -151,6 +151,7 @@ window.CATALOGO.en = {
   "Il CV supera i 4 MB.": "The CV is over 4 MB.",
   "Il campeggio": "The campsite",
   "Il saldo si paga all’arrivo, al check-in.": "The balance is paid on arrival, at check-in.",
+  "Impostazioni cookie": "Cookie settings",
   "In breve: {{nome}}": "In brief: {{nome}}",
   "In legno, coperta": "Wooden, covered",
   "In legno, parzialmente coperta": "Wooden, partly covered",

@@ -122,15 +122,6 @@ window.MOTORE = {
   },
 };
 
-/* Informativa privacy del camping su iubenda, una per lingua (le stesse del sito precedente).
-   La cookie policy è lo stesso indirizzo seguito da /cookie-policy.
-   Le usano il piè di pagina e i link con data-informativa nei consensi dei moduli. */
-window.INFORMATIVA = {
-  it: 'https://www.iubenda.com/privacy-policy/30980638',
-  en: 'https://www.iubenda.com/privacy-policy/39090658',
-  de: 'https://www.iubenda.com/privacy-policy/13679441',
-};
-
 /* ---------------------------------------------------------------- V2
    Tutto quello che il cliente aggiorna ogni stagione sta qui sotto.
    daConfermare resta nei dati, ma non disegna più note né bordi. */

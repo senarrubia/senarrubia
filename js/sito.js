@@ -87,10 +87,15 @@
         </div>
         <div class="piede__fondo">
           <span>© S'Ena Arrubia Camping · P.IVA 01173130954</span>
-          <span><a href="${informativa}" target="_blank" rel="noopener">${t('Privacy')}</a> · <a href="${informativa}/cookie-policy" target="_blank" rel="noopener">${t('Cookie')}</a> · Credits: <a href="https://digitaldrop.eu" target="_blank" rel="noopener">Drop srl</a></span>
+          <span><a href="${informativa}" target="_blank" rel="noopener">${t('Privacy')}</a> · <a href="${informativa}/cookie-policy" target="_blank" rel="noopener">${t('Cookie')}</a> · <a href="#" data-preferenze-cookie>${t('Impostazioni cookie')}</a> · Credits:&nbsp;<a href="https://digitaldrop.eu" target="_blank" rel="noopener">Drop&nbsp;srl</a></span>
         </div>
       </div>
     </footer>`;
+    // Riapre il pannello di iubenda per cambiare le scelte sui cookie (banner caricato da js/consenso.js)
+    document.querySelector('[data-preferenze-cookie]').addEventListener('click', e => {
+      e.preventDefault();
+      if (window._iub && _iub.cs && _iub.cs.api) _iub.cs.api.openPreferences();
+    });
   }
 
   /* ------------------------------------------------------- scorrimento */
