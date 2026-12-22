@@ -225,6 +225,7 @@
 
 /* ------------------------------------------------ DOCUMENTI da scaricare */
 .documenti { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 10px; }
+.intesta .documenti:empty { min-height: 76px; } /* posto per il PDF del regolamento, prima che lo script lo aggiunga */
 .documenti a, .documenti span.doc { display: grid; grid-template-columns: 44px 1fr auto; gap: 14px; align-items: center; padding: 14px; border-radius: 16px; border: 1px solid var(--se-border-soft); text-decoration: none; color: inherit; transition: border-color .25s, background .25s; }
 .documenti a:hover { border-color: var(--se-cotto); background: var(--sabbia-chiara); }
 .documenti .doc__ico { width: 44px; height: 44px; border-radius: 10px; background: var(--se-bg-dark); color: var(--se-bianco); display: grid; place-items: center; font-size: .7rem; font-weight: 900; letter-spacing: .06em; }
@@ -288,6 +289,11 @@ a.taglia .link-freccia { justify-self: start; }
 
 /* ------------------------------------------------ MAPPA interattiva */
 .mappa-int { position: relative; border-radius: var(--se-radius-lg); overflow: hidden; background: var(--se-bg-sky); box-shadow: 0 30px 60px -40px rgba(80, 25, 18, .45); }
+/* prima che lo script la disegni, la mappa tiene il suo posto; i filtri cambiano altezza con lo schermo,
+   quindi finché non ci sono la mappa resta invisibile e compare già al suo posto (niente salti, CLS) */
+.mappa-int:empty { aspect-ratio: 5072 / 2837; }
+@media (max-width: 760px) { .mappa-int:empty { aspect-ratio: 5072 / 6525; } }
+#filtri:empty ~ * { visibility: hidden; }
 .mappa-int__tela { position: relative; aspect-ratio: 5072 / 2837; }
 .mappa-int__tela > img { width: 100%; height: 100%; display: block; }
 .mappa-int__scorri { overflow: auto; overscroll-behavior-x: contain; }
@@ -364,6 +370,7 @@ a.taglia .link-freccia { justify-self: start; }
 
 /* ------------------------------------------------ OFFERTE */
 .offerte-l { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.offerte-l:empty { min-height: 100svh; } /* posto per le offerte, prima che lo script le scriva (CLS) */
 .offerta { border-radius: var(--se-radius-lg); background: var(--se-bianco); border: 1px solid var(--se-border-soft); padding: 28px; display: grid; gap: 18px; align-content: start; position: relative; overflow: hidden; }
 .offerta__grande { font-size: clamp(3rem, 6vw, 5rem); font-weight: 900; line-height: .9; letter-spacing: -.04em; color: var(--se-fg-accent); }
 .offerta h3 { margin: 0; font-size: 1.45rem; font-weight: 900; color: var(--se-fg-title); }

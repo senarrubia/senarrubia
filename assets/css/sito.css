@@ -254,7 +254,7 @@ button { font: inherit; color: inherit; }
 
 /* --------------------------------------------------- PANNELLI IMPILATI */
 .pannelli { position: relative; }
-.pannello { position: relative; height: 100svh; min-height: 560px; overflow: hidden; color: var(--se-bianco); display: flex; align-items: flex-end; }
+.pannello { position: sticky; top: 0; height: 100svh; min-height: 560px; overflow: hidden; color: var(--se-bianco); display: flex; align-items: flex-end; }
 .pannello__img { position: absolute; inset: 0; }
 .pannello__img img { width: 100%; height: 100%; object-fit: cover; }
 .pannello::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(40, 14, 10, .62) 0%, rgba(40, 14, 10, .1) 60%); pointer-events: none; }
@@ -394,6 +394,9 @@ button { font: inherit; color: inherit; }
 
 /* ------------------------------------------------------- RISULTATI */
 .risultati { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: clamp(20px, 2.4vw, 36px); padding-block: 24px clamp(80px, 10vw, 140px); }
+/* prima che lo script le scriva, lista e conteggio tengono già il loro posto: la pagina non salta */
+.risultati:empty { min-height: 100svh; }
+.filtro__conta:empty::before { content: "\00a0"; }
 .alloggio { position: relative; display: grid; grid-template-rows: auto 1fr; background: var(--se-bianco); border-radius: var(--se-radius-lg); overflow: hidden; border: 1px solid var(--se-border-soft); transition: box-shadow .5s var(--ease), transform .5s var(--ease); }
 .alloggio:hover { box-shadow: 0 30px 60px -30px rgba(80, 25, 18, .35); transform: translateY(-4px); }
 .alloggio__foto { position: relative; aspect-ratio: 3 / 2; overflow: hidden; display: block; }

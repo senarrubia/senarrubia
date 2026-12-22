@@ -448,20 +448,29 @@
       if (!conditions.largo || conditions.dito) return;
       gsap.set(orz.querySelector('.orizzontale__vetrina'), { overflowX: 'hidden', scrollSnapType: 'none' });
       const dist = () => bin.scrollWidth - innerWidth;
+      // La sezione si ferma con position: sticky e diventa alta quanto lo schermo più il percorso
+      // delle card (il pin di ScrollTrigger faceva saltare la pagina, CLS)
+      const schermo = orz.querySelector('.orizzontale__schermo');
+      gsap.set(orz, { overflow: 'clip' });
+      gsap.set(schermo, { position: 'sticky', top: 0 });
+      const alto = () => { orz.style.height = schermo.offsetHeight + dist() + 'px'; };
+      alto();
+      ScrollTrigger.addEventListener('refreshInit', alto);
       gsap.to(bin, { x: () => -dist(), ease: 'none',
-        scrollTrigger: { trigger: orz, start: 'top top', end: () => '+=' + dist(), pin: true, scrub: .8, invalidateOnRefresh: true, anticipatePin: 1 } });
+        scrollTrigger: { trigger: orz, start: 'top top', end: () => '+=' + dist(), scrub: .8, invalidateOnRefresh: true } });
       bin.querySelectorAll('.card-s img').forEach(img => gsap.fromTo(img, { scale: 1.2 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: orz, start: 'top top', end: () => '+=' + dist(), scrub: true } }));
+      return () => { ScrollTrigger.removeEventListener('refreshInit', alto); orz.style.height = ''; };
     });
   }
 
-  // PANNELLI: spiaggia, pineta, oasi si impilano uno sull'altro
+  // PANNELLI: spiaggia, pineta, oasi si impilano uno sull'altro.
+  // Restano fermi con position: sticky (CSS): il pin di ScrollTrigger sui telefoni faceva saltare la pagina (CLS).
   const pann = gsap.utils.toArray('.pannello');
   pann.forEach((p, n) => {
     const img = p.querySelector('.pannello__img img');
     gsap.fromTo(img, { scale: 1.15 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: p, start: 'top bottom', end: 'top top', scrub: true } });
     gsap.from(p.querySelectorAll('.pannello__corpo > *'), { y: 50, opacity: 0, duration: 1, stagger: .08, ease: 'power3.out', scrollTrigger: { trigger: p, start: 'top 45%' } });
     if (n < pann.length - 1) {
-      ScrollTrigger.create({ trigger: p, start: 'top top', pin: true, pinSpacing: false, end: () => '+=' + p.offsetHeight });
       gsap.to(p.querySelector('.pannello__corpo'), { opacity: 0, y: -60, ease: 'none', scrollTrigger: { trigger: pann[n + 1], start: 'top 70%', end: 'top 20%', scrub: true } });
     }
   });
